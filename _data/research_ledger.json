@@ -2,16 +2,21 @@
   "schema_version": 1,
   "title": "研究问题与进展",
   "last_scan": {
-    "checked_on": "2026-11-27",
-    "period_start": "2026-11-20",
-    "period_end": "2026-11-27",
-    "search_start": "2026-11-19",
-    "note": "本期从 11-19 重叠扫描；新增 6 条（数学结果 4 条、AI/科研工作流 2 条），复核 12 条既有记录，实质状态变化 0。数学核到对象、维数、解/变分类、边界与主方法接口；未逐篇独立复证。AI 把官方发布、预印本、Lean artifact、形式化范围与独立接受分开，尤其不把 OpenAI 的重大声明直接标成已解决。",
+    "checked_on": "2026-12-04",
+    "period_start": "2026-11-27",
+    "period_end": "2026-12-04",
+    "search_start": "2026-11-26",
+    "note": "本期从 11-26 重叠扫描；新增 10 条（数学结果 7 条、AI/科研工作流 3 条），复核 14 条既有记录，实质状态变化 1 条（有限奇集 singular Yamabe：watch→preprint），另记录 KLS v3 与一项旧元数据校正。数学核到方程/几何对象、维数、解类、边界和关键阈值；未逐篇独立复证。AI 区分官方产品、形式化 artifact、作者证明声明与独立重放。",
     "pending_rechecks": [
       {
         "source_id": "chan25",
         "since": "2026-10-08",
-        "reason": "2026-11-27 再次保留：arXiv 版本和 JAMS DOI 状态未改变；期刊全文仍未逐行复核。"
+        "reason": "2026-12-04 保留：arXiv v2 与 JAMS DOI 已知；期刊全文仍未逐行复核。"
+      },
+      {
+        "source_id": "blowupzoo26-leray",
+        "since": "2026-12-04",
+        "reason": "需在固定工具链本地构建并审计公理/Comparator/数值证书后，才能把形式化存在升级为独立重放。"
       }
     ]
   },
@@ -54,11 +59,11 @@
     "liu26": {
       "title": "Hessian Estimates for Convex Solutions of Hessian Quotient Equations via Compactness",
       "authors": "Jianxiang Liu",
-      "url": "https://arxiv.org/abs/2610.08442v1",
-      "date": "2026-10-06",
-      "version": "v1",
+      "url": "https://arxiv.org/abs/2610.08442v2",
+      "date": "2026-10-15",
+      "version": "v2；初稿 2026-10-06",
       "type": "paper",
-      "read_depth": "2026-11-20：核对 arXiv v1 元数据、摘要、两类 Hessian 商与倒数凹性；页面索引可访问，未逐行重审证明。"
+      "read_depth": "2026-12-04：校正为当前 v2；核对摘要中 σ_n/σ_{n−2}=1 与 σ_n/σ_{n−1}=f(x,u,Du)、1/f 对 p 凹的范围；未逐行重审证明。"
     },
     "hujiang26": {
       "title": "Oblique boundary value problems for n-1type augmented Hessian equations",
@@ -394,13 +399,13 @@
       "read_depth": "2026-10-23：摘要、主要单调性、重参数化与 Hamilton–Jacobi 表述；确认核心范围是平面凸体。"
     },
     "songzhang26kls": {
-      "title": "A Proof of the KLS Conjecture",
-      "authors": "Yutong Song · Ruoqi Zhang",
-      "url": "https://arxiv.org/pdf/2610.01447v2",
-      "date": "2026-10-04",
-      "version": "v2",
+      "title": "An O(1) Bound for the KLS Constant",
+      "authors": "Zhao Song · Xinzhi Zhang",
+      "url": "https://arxiv.org/abs/2610.01447v3",
+      "date": "2026-11-27",
+      "version": "v3；77 页、3 图",
       "type": "paper",
-      "read_depth": "2026-10-23：摘要、Theorem 1.1/9.1 与高阶多项式方差—迭代改进框架；未审计 140 页全部证明。"
+      "read_depth": "2026-12-04：核对 v3 元数据、摘要中的 ψ_n≤C 与 C_P≤C′ 声明；未逐行比较 v2→v3 的全部证明改写，也未独立复证。"
     },
     "bizeul26kls": {
       "title": "A Short Proof of the KLS Conjecture",
@@ -959,6 +964,123 @@
       "version": "November 24 edition",
       "type": "official",
       "read_depth": "2026-11-27：核对任意实系数强多项式算法声明、rational-data bit-length 与 Lean rational RAM scope；未独立复核论文或 statement–paper 对齐。"
+    },
+    "lyu26khessian-neumann": {
+      "title": "On the Neumann problem for the k-Hessian equation in uniformly convex domains",
+      "authors": "Yasheng Lyu",
+      "url": "https://arxiv.org/abs/2612.06290",
+      "date": "2026-12-03",
+      "version": "v1；arXiv 提交 2026-12-03 UTC",
+      "type": "paper",
+      "read_depth": "2026-12-04：核对摘要、边值条件 (1.2)/(1.3)、Theorems 1.1–1.2、Corollary 1.3 与反例范围；未逐行审计全篇证明。"
+    },
+    "jinliu26-real-complex-khessian": {
+      "title": "Interior regularity of real and complex k-Hessian equations",
+      "authors": "Xishen Jin · Jiawei Liu · Xi Zhang",
+      "url": "https://arxiv.org/abs/2612.06142",
+      "date": "2026-12-03",
+      "version": "v1",
+      "type": "paper",
+      "read_depth": "2026-12-04：核对 arXiv 摘要、阈值 α>1−2/k、径向平均误差判据及正密度条件；未逐行复核证明。"
+    },
+    "deng26-complex-ma-optimal": {
+      "title": "An Optimal Interior C^{2,β} Estimate for the Complex Monge-Ampère Equation",
+      "authors": "Jie Deng · Jingchen Hu · Liding Huang · Jiawei Liu · Li Sheng · Xi Zhang",
+      "url": "https://arxiv.org/abs/2611.41865",
+      "date": "2026-11-30",
+      "version": "v1",
+      "type": "paper",
+      "read_depth": "2026-12-04：核对摘要、C^{1,α} 阈值 α>1−2/n、f>0 与 Błocki–Dinew Question 24 的作者结论；未逐行审计最优性论证。"
+    },
+    "maldonado26-ma-oscillation": {
+      "title": "Sharp interior Hessian estimates for the Monge–Ampère equation I: Relative mean oscillation and W^{2,p} regularity on sections",
+      "authors": "Diego Maldonado",
+      "url": "https://arxiv.org/abs/2612.00591",
+      "date": "2026-12-01",
+      "version": "v1",
+      "type": "paper",
+      "read_depth": "2026-12-04：核对摘要中的 section 相对振荡、p^{-1} 小振荡尺度、VMO→W^{2,p} 与 Dini 充要条件；未逐行审计尖锐例。"
+    },
+    "jiangji26-hessian-quotient-ko": {
+      "title": "Necessary and sufficient conditions for global solvability of Hessian quotient inequalities",
+      "authors": "Feida Jiang · Jingwen Ji",
+      "url": "https://arxiv.org/abs/2612.03289",
+      "date": "2026-12-02",
+      "version": "v1",
+      "type": "paper",
+      "read_depth": "2026-12-04：核对摘要中的算子、1≤l<k≤n、f 的单调性与积分充要条件，以及作者明确回答的问题；未逐行复核 viscosity 比较论证。"
+    },
+    "lili26-minkowski-surfaces": {
+      "title": "Minkowski inequality for surfaces",
+      "authors": "Junfang Li · Xiaolong Li",
+      "url": "https://arxiv.org/abs/2612.06212",
+      "date": "2026-12-03",
+      "version": "v1",
+      "type": "paper",
+      "read_depth": "2026-12-04：核对摘要中的任意亏格/可不连通光滑嵌入曲面、负平均曲率修正项、等号与 C^{1,1} 范围；未逐行审计球面障碍问题和谱不等式。"
+    },
+    "delpinowei26-fractional-simons": {
+      "title": "Minimality of the Simons cone and entire minimal graphs for the fractional perimeter",
+      "authors": "Manuel del Pino · Juncheng Wei",
+      "url": "https://arxiv.org/abs/2612.00928",
+      "date": "2026-12-01",
+      "version": "v1",
+      "type": "paper",
+      "read_depth": "2026-12-04：核对摘要中的环境 R^9、分数周长指数接近 1、非仿射整图、渐近次数与 BDGG 极限；未审计 inner–outer gluing 的闭合。"
+    },
+    "hanetal26-singular-yamabe": {
+      "title": "Existence of complete singular solutions of the Yamabe equation at prescribed points",
+      "authors": "Zheng-Chao Han · Qinfeng Jiang · Hua-Yang Wang · Jingang Xiong · Lei Zhang",
+      "url": "https://arxiv.org/abs/2611.34526v2",
+      "date": "2026-11-28",
+      "version": "v2；初稿 2026-11-25；106 页 preliminary note",
+      "type": "paper",
+      "read_depth": "2026-12-04：核对摘要、v2 历史、有限非空点集的充要条件、Fowler 渐近与退化极小子范围；闭奇集推广只按摘要的 announced 结果记录，未逐行审计 106 页证明。"
+    },
+    "george26-leray-formal": {
+      "title": "Formalizing Leray-Hopf Nonuniqueness for the Unforced Navier-Stokes Equations",
+      "authors": "Robert Joseph George · Changhe Yang · Peicong Song · Thomas Y. Hou · Anima Anandkumar",
+      "url": "https://arxiv.org/abs/2612.04720",
+      "date": "2026-12-02",
+      "version": "v1；38 页",
+      "type": "paper",
+      "read_depth": "2026-12-04：核对摘要、形式化范围、117,000+ 数值证书、精确/区间算术和三项论证改造；未本地构建 Lean 或重算数值证书。"
+    },
+    "blowupzoo26-leray": {
+      "title": "BlowupZoo: Navier–Stokes nonuniqueness formalization",
+      "authors": "LeanDojo contributors",
+      "url": "https://github.com/lean-dojo/BlowupZoo/tree/5fc473b5a8dddb4a254566e3237068ff90915bd2/NavierStokes/Nonuniqueness",
+      "date": "2026-12-04",
+      "version": "fixed commit 5fc473b5a8dddb4a254566e3237068ff90915bd2",
+      "type": "official",
+      "read_depth": "2026-12-04：核对论文链接到的固定提交、主 statement、Comparator 与 verification summary 路径；未克隆、构建或审计允许公理。"
+    },
+    "deepmind26-antigravity-literature": {
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "authors": "Anoushka Mazumdar · Lindsay Willmore · Taylan Cemgil · Johannes Welbl",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "date": "2026-12-01",
+      "version": "official science post",
+      "type": "official",
+      "read_depth": "2026-12-04：核对 Dataset Curator、Citation Checker、Paper Finder 的公开流程、12 组/1,036 篇数据集基准和 17 篇/969 条参考文献核查范围；未独立复现实验。"
+    },
+    "anthropic26-claude-science-changelog": {
+      "title": "Access to Claude Science is moving into Claude",
+      "authors": "Anthropic",
+      "url": "https://claude.com/changelog/claude-science-moving-into-claude",
+      "date": "2026-12-02",
+      "version": "official beta changelog",
+      "type": "official",
+      "read_depth": "2026-12-04：核对 Claude 网页/桌面端滚动开放、Science plugin、旧独立应用关闭日期和旧项目不自动迁移；未测试实际可用性。"
+    },
+    "anthropic26-claude-science": {
+      "title": "Claude Science, an AI workbench for scientists, is now available",
+      "authors": "Anthropic",
+      "url": "https://www.anthropic.com/news/claude-science-ai-workbench",
+      "date": "2026-12-03",
+      "version": "official post；2026-12-03 edit",
+      "type": "official",
+      "read_depth": "2026-12-04：核对可审计 artifact、可配置本地/云/HPC 计算、协调 agent 与 reviewer agent 说明；这些是官方产品描述，未视为独立科研准确性证据。"
     }
   },
   "entries": [
@@ -1016,8 +1138,8 @@
       "evidence": "extension",
       "source_date": "2026-10-06",
       "added_on": "2026-10-09",
-      "updated_on": "2026-11-27",
-      "checked_on": "2026-11-27",
+      "updated_on": "2026-12-04",
+      "checked_on": "2026-12-04",
       "priority": 2,
       "source_ids": [
         "liu26",
@@ -1037,7 +1159,8 @@
         "20261030-20261106",
         "20261106-20261113",
         "20261113-20261120",
-        "20261120-20261127"
+        "20261120-20261127",
+        "20261127-20261204"
       ],
       "history": [
         {
@@ -1063,6 +1186,10 @@
         {
           "date": "2026-11-27",
           "note": "本期新论文不处理实 Hessian 商方程中 D²_pp(1/f)≤0 的替换；未见新反例或一般替代条件，继续 watch。"
+        },
+        {
+          "date": "2026-12-04",
+          "note": "校正 Jianxiang Liu 稿为 10-15 的 v2；本周新 Hessian 商整解判据与 k-Hessian 正则性均不去掉 σ_n/σ_{n−1}=f(x,u,Du) 中 1/f 的梯度凹性，继续 watch。"
         }
       ]
     },
@@ -1079,8 +1206,8 @@
       "evidence": "extension",
       "source_date": "2026-10-08",
       "added_on": "2026-10-09",
-      "updated_on": "2026-11-27",
-      "checked_on": "2026-11-27",
+      "updated_on": "2026-12-04",
+      "checked_on": "2026-12-04",
       "priority": 3,
       "source_ids": [
         "hujiang26",
@@ -1099,7 +1226,8 @@
         "20261002-20261009",
         "20261009-20261016",
         "20261113-20261120",
-        "20261120-20261127"
+        "20261120-20261127",
+        "20261127-20261204"
       ],
       "history": [
         {
@@ -1117,6 +1245,10 @@
         {
           "date": "2026-11-27",
           "note": "检索未见 arXiv:2610.11400 在 v2 后更新；本期各向异性流/极小几何结果不触及 γ=1 斜边值端点。"
+        },
+        {
+          "date": "2026-12-04",
+          "note": "arXiv:2610.11400 仍为 v2；新 k-Hessian Neumann/Robin 论文研究 σ_k(D²u)=f 的法向边值，算子结构不同，不能关闭 γ=1 的 augmented-Hessian 斜边值端点。"
         }
       ]
     },
@@ -1133,8 +1265,8 @@
       "evidence": "explicit",
       "source_date": "2026-10-07",
       "added_on": "2026-10-09",
-      "updated_on": "2026-11-27",
-      "checked_on": "2026-11-27",
+      "updated_on": "2026-12-04",
+      "checked_on": "2026-12-04",
       "priority": 3,
       "source_ids": [
         "choi26"
@@ -1152,7 +1284,8 @@
         "20261009-20261016",
         "20261030-20261106",
         "20261113-20261120",
-        "20261120-20261127"
+        "20261120-20261127",
+        "20261127-20261204"
       ],
       "history": [
         {
@@ -1174,6 +1307,10 @@
         {
           "date": "2026-11-27",
           "note": "新各向异性弱流与总曲率切流定理均不控制 extinction deficit 到球距离；原定量稳定性问题继续 open。"
+        },
+        {
+          "date": "2026-12-04",
+          "note": "新 Minkowski 曲面不等式提供更广刚性工具，但尚无 extinction deficit 到球距离的定量估计；原问题继续 open。"
         }
       ]
     },
@@ -1190,8 +1327,8 @@
       "evidence": "explicit",
       "source_date": "2026-10-07",
       "added_on": "2026-10-09",
-      "updated_on": "2026-11-27",
-      "checked_on": "2026-11-27",
+      "updated_on": "2026-12-04",
+      "checked_on": "2026-12-04",
       "priority": 2,
       "source_ids": [
         "choi26"
@@ -1209,7 +1346,8 @@
         "20261009-20261016",
         "20261030-20261106",
         "20261113-20261120",
-        "20261120-20261127"
+        "20261120-20261127",
+        "20261127-20261204"
       ],
       "history": [
         {
@@ -1231,6 +1369,10 @@
         {
           "date": "2026-11-27",
           "note": "本期椭圆正则化仍在 Euclidean 空间研究各向异性流，未给出 Cartan–Hadamard 环境中的尖锐寿命不等式。"
+        },
+        {
+          "date": "2026-12-04",
+          "note": "本周未见 Cartan–Hadamard 或高余维环境中的尖锐 MCF 消失时间定理；继续 open。"
         }
       ]
     },
@@ -1288,8 +1430,8 @@
       "evidence": "explicit",
       "source_date": "2026-10-06",
       "added_on": "2026-10-09",
-      "updated_on": "2026-11-27",
-      "checked_on": "2026-11-27",
+      "updated_on": "2026-12-04",
+      "checked_on": "2026-12-04",
       "priority": 3,
       "source_ids": [
         "lu26",
@@ -1314,7 +1456,8 @@
         "20261030-20261106",
         "20261106-20261113",
         "20261113-20261120",
-        "20261120-20261127"
+        "20261120-20261127",
+        "20261127-20261204"
       ],
       "history": [
         {
@@ -1340,6 +1483,10 @@
         {
           "date": "2026-11-27",
           "note": "openai/math 已更新至 3344da5，但 11-23/24 history 未列 log-BM 修订；本站仍未重放原 Lean/Comparator，继续 watch。"
+        },
+        {
+          "date": "2026-12-04",
+          "note": "openai/math 主分支仍停在固定提交 3344da5，history 无 log-BM 修订；Lu 稿仍为 v3，本站仍未重放 Comparator，继续 watch。"
         }
       ]
     },
@@ -2173,10 +2320,10 @@
     },
     {
       "id": "singular-yamabe-finite-set",
-      "title": "正 Yamabe 常数流形上有限奇集的完整度量构造声明",
-      "title_en": "Claimed Complete Singular-Yamabe Construction for Finite Singular Sets",
+      "title": "有限指定奇点 singular Yamabe 的存在分类",
+      "title_en": "Existence Classification for Singular Yamabe Metrics with Prescribed Finite Singular Sets",
       "kind": "result",
-      "status": "watch",
+      "status": "preprint",
       "topics": [
         "conformal",
         "hessian"
@@ -2184,25 +2331,27 @@
       "evidence": "theorem",
       "source_date": "2026-10-22",
       "added_on": "2026-10-23",
-      "updated_on": "2026-11-27",
-      "checked_on": "2026-11-27",
+      "updated_on": "2026-12-04",
+      "checked_on": "2026-12-04",
       "priority": 3,
       "source_ids": [
-        "chenma26singularyamabe"
+        "chenma26singularyamabe",
+        "hanetal26-singular-yamabe"
       ],
-      "summary": "Chen–Ma 声明：任意正 Yamabe 常数的闭连通流形及任意至少两点的有限集合，都存在在补集上完备、常正标量曲率的共形度量。",
-      "formulation": "对光滑闭连通 $(M^n,g)$、$n\\ge3$、Yamabe 常数为正，以及有限 $\\Lambda\\subset M$、$|\\Lambda|\\ge2$，作者主定理构造 $M\\setminus\\Lambda$ 上标量曲率 $n(n-1)$ 的完备共形度量。",
-      "known": "作者称其完成 Schoen 的相关存在猜想；路线包含 Green 函数归一化、奇端的低/高模态分析、增广逆、拼接及有限维约化。",
-      "gap": "“完全解决”目前是新预印本的作者声明；本次未独立审计拼接误差、线性核和有限维方程，也未确认同行接受。与其他同名 Schoen 猜想必须区分。",
-      "method": "奇 Yamabe 拼接、谱分解、加权逆算子与有限维约化。",
-      "relevance": "把非线性椭圆估计、共形临界缩放和孤立奇点联系起来，可与 k-Hessian 奇点结果交叉学习。",
-      "next_step": "核对低维既有工作与本稿新增高维步骤，重点审查增广逆的统一界和约化方程的可解性。",
+      "summary": "Chen–Ma 与 Han–Jiang–Wang–Xiong–Zhang 的两份独立预印本均构造有限指定奇点上的完备常正标量曲率共形度量；后者进一步给出正 conformal class 中的精确存在判据。",
+      "formulation": "对闭连通 (M^n,g)、n≥3 与非空有限 P，Han 等证明：M\\P 上存在完备正常标量曲率共形度量，当且仅当 Y(M,[g])>0 且 [g] 非 round 或 |P|≥2；非 round 正类可规定小 neck 尺寸比例并得到 Fowler 渐近。",
+      "known": "这包含 |P|≥2 的原构造范围，并说明 round conformal class 的单点例外；序列 neck→0 时可在奇点外收敛到 Yamabe minimizing metric，且允许退化极小子与任意曲率 jets。",
+      "gap": "新稿是 106 页 preliminary note、作者明确说不拟投稿；闭奇集的容量零推广在摘要中只写为 announced。本站未逐行审计两条独立拼接路线，因此状态升级为 preprint 而非 established。",
+      "method": "Green/Fowler 模型、加权线性理论、奇端 gluing 与有限维约化；新稿还处理退化 Yamabe minimizer。",
+      "relevance": "这是共形临界椭圆方程中一个精确存在分类，也为 Hessian 奇点与非紧端的拼接方法提供可迁移框架。",
+      "next_step": "逐项比较两稿在退化核、neck 参数和有限维平衡上的假设；把 finite-set 定理与尚未完整证明的容量零闭集推广严格分开。",
       "company": "",
       "issues": [
         "20261016-20261023",
         "20261106-20261113",
         "20261113-20261120",
-        "20261120-20261127"
+        "20261120-20261127",
+        "20261127-20261204"
       ],
       "history": [
         {
@@ -2220,6 +2369,10 @@
         {
           "date": "2026-11-27",
           "note": "本期检索未见 arXiv:2610.31058 的新版本、撤回或独立全面审计；作者解决声明的证据等级不变。"
+        },
+        {
+          "date": "2026-12-04",
+          "note": "发现 arXiv:2611.34526 于 11-28 更新为 v2，并给出 finite prescribed set 的精确充要条件；与 Chen–Ma 独立预印本相互印证。状态由 watch 调整为 preprint，但因两稿均未独立逐行审计、后者为 preliminary note，不升级为 established。"
         }
       ]
     },
@@ -2310,8 +2463,8 @@
       "evidence": "theorem",
       "source_date": "2026-10-21",
       "added_on": "2026-10-23",
-      "updated_on": "2026-11-27",
-      "checked_on": "2026-11-27",
+      "updated_on": "2026-12-04",
+      "checked_on": "2026-12-04",
       "priority": 3,
       "source_ids": [
         "songzhang26kls",
@@ -2322,8 +2475,8 @@
       ],
       "summary": "KLS 的维数无关谱隙出现三份相互关联但路线不同的证明稿；微软本周公开人主导的 agentic 探索过程，并有 Lean 形式化仓库作为额外证据层。",
       "formulation": "KLS 要求各维各向同性 log-concave 概率测度的 Poincaré 常数由绝对常数统一控制。Song–Zhang 声明维数无关界；Bizeul–Klartag–Lehec 给较短证明并使用其关键判据；Balasubramanian–Kasiviswanathan 给显式 $C_P\\le25$ 的变分路线。KLS500 仓库声明 Lean 4 形式化得到一个维数无关的 500 界。",
-      "known": "Song–Zhang 保持 v2，Bizeul–Klartag–Lehec 保持 v1；Balasubramanian–Kasiviswanathan 于 11 月 9 日更新为 v3，题名改为维数无关 Poincaré 界，仍给出 C_P≤25 的确定性变分证明。KLS500 形式化仍是额外证据层，本站未本地构建。",
-      "gap": "多份预印本、v3 修订、公司叙述和形式化代码增加证据层次，却不等于本次已独立验证。尚未本地构建 Lean、审计依赖/公理或逐行核对三条证明路线，也未等待期刊与更广泛同行评议。",
+      "known": "Song–Zhang 于 11 月 27 日更新为 v3，题名为 An O(1) Bound for the KLS Constant，仍声明维数无关 Cheeger/Poincaré 界；Bizeul–Klartag–Lehec 保持 v1，Balasubramanian–Kasiviswanathan保持 11 月 9 日 v3 与 C_P≤25。KLS500 形式化仍是额外证据层。",
+      "gap": "v3 是重要修订，但摘要结论未变；多份预印本、公司叙述与形式化代码不等于本站独立验证。尚未本地构建 Lean、审计依赖/公理或逐行比较三条路线。",
       "method": "高阶多项式方差、曲率与 Poincaré 比较、迭代改进；另一路使用确定性变分论证；科研流程采用人主导的多 agent 候选生成与筛选。",
       "relevance": "KLS 直接连接 log-concave 测度、谱隙与凸几何；AI 过程也为数学 agent 的角色分工、失败对照和形式化验证提供可复用案例。",
       "next_step": "独立构建 KLS500 并记录公理/依赖；制作三份证明的依赖图，优先核查 Song–Zhang 判据到短证明和显式常数路线的接口。",
@@ -2333,7 +2486,8 @@
         "20261030-20261106",
         "20261106-20261113",
         "20261113-20261120",
-        "20261120-20261127"
+        "20261120-20261127",
+        "20261127-20261204"
       ],
       "history": [
         {
@@ -2355,6 +2509,10 @@
         {
           "date": "2026-11-27",
           "note": "显式常数稿仍为 2026-11-09 的 v3、C_P≤25；本期未见新修订、撤回或独立 Lean 重放。"
+        },
+        {
+          "date": "2026-12-04",
+          "note": "发现主稿 arXiv:2610.01447 于 11-27 更新为 v3（77 页、3 图），题名和作者元数据亦据 arXiv 校正；核心 O(1) 声明不变，未出现撤回或独立重放，继续 watch。"
         }
       ]
     },
@@ -2591,8 +2749,8 @@
       "evidence": "theorem",
       "source_date": "2026-10-27",
       "added_on": "2026-10-30",
-      "updated_on": "2026-11-27",
-      "checked_on": "2026-11-27",
+      "updated_on": "2026-12-04",
+      "checked_on": "2026-12-04",
       "priority": 3,
       "source_ids": [
         "delellisglaudo26plateau1",
@@ -2610,7 +2768,8 @@
         "20261023-20261030",
         "20261030-20261106",
         "20261113-20261120",
-        "20261120-20261127"
+        "20261120-20261127",
+        "20261127-20261204"
       ],
       "history": [
         {
@@ -2628,6 +2787,10 @@
         {
           "date": "2026-11-27",
           "note": "本期未见 Boundary Plateau Laws I/II 的新版本或纠错；新 Schoen–Wolfson 锥结果对象和 competitor 类不同。"
+        },
+        {
+          "date": "2026-12-04",
+          "note": "Boundary Plateau Laws I/II 均仍为 v1；本周 fractional Simons 锥与嵌入曲面 Minkowski 不等式的 competitor/对象不同，不改变分类声明状态。"
         }
       ]
     },
@@ -2939,8 +3102,8 @@
       "evidence": "theorem",
       "source_date": "2026-11-05",
       "added_on": "2026-11-06",
-      "updated_on": "2026-11-27",
-      "checked_on": "2026-11-27",
+      "updated_on": "2026-12-04",
+      "checked_on": "2026-12-04",
       "priority": 3,
       "source_ids": [
         "bi26densitytwo"
@@ -2957,7 +3120,8 @@
         "20261030-20261106",
         "20261106-20261113",
         "20261113-20261120",
-        "20261120-20261127"
+        "20261120-20261127",
+        "20261127-20261204"
       ],
       "history": [
         {
@@ -2975,6 +3139,10 @@
         {
           "date": "2026-11-27",
           "note": "本期未见 arXiv:2611.08212 的修订或撤回；新自由边界 varifold/MCF 结果不触及 R³ 密度二分类。"
+        },
+        {
+          "date": "2026-12-04",
+          "note": "arXiv:2611.08212 仍为 v1；本周极小/分数极小结果未处理 R³ 密度二分类，继续 watch。"
         }
       ]
     },
@@ -3170,8 +3338,8 @@
       "evidence": "explicit",
       "source_date": "2026-11-08",
       "added_on": "2026-11-13",
-      "updated_on": "2026-11-27",
-      "checked_on": "2026-11-27",
+      "updated_on": "2026-12-04",
+      "checked_on": "2026-12-04",
       "priority": 3,
       "source_ids": [
         "huangzhang26complexhessian"
@@ -3187,7 +3355,8 @@
       "issues": [
         "20261106-20261113",
         "20261113-20261120",
-        "20261120-20261127"
+        "20261120-20261127",
+        "20261127-20261204"
       ],
       "history": [
         {
@@ -3201,6 +3370,10 @@
         {
           "date": "2026-11-27",
           "note": "本期未发现解决 Γ_k 退化密度近似与 β-一致误差的新结果；arXiv:2611.11176 的明确问题继续 open。"
+        },
+        {
+          "date": "2026-12-04",
+          "note": "arXiv:2611.11176 仍为 v1；本周实/复 k-Hessian 内部正则性要求正密度或局部条件，未给退化 Γ_k 正近似的统一二阶—梯度常数，继续 open。"
         }
       ]
     },
@@ -3216,8 +3389,8 @@
       "evidence": "explicit",
       "source_date": "2026-11-08",
       "added_on": "2026-11-13",
-      "updated_on": "2026-11-27",
-      "checked_on": "2026-11-27",
+      "updated_on": "2026-12-04",
+      "checked_on": "2026-12-04",
       "priority": 2,
       "source_ids": [
         "huangzhang26complexhessian"
@@ -3233,7 +3406,8 @@
       "issues": [
         "20261106-20261113",
         "20261113-20261120",
-        "20261120-20261127"
+        "20261120-20261127",
+        "20261127-20261204"
       ],
       "history": [
         {
@@ -3247,6 +3421,10 @@
         {
           "date": "2026-11-27",
           "note": "本期未发现把线性二阶—梯度估计推广到有 torsion 的紧 Hermitian 流形的新稿，继续 open。"
+        },
+        {
+          "date": "2026-12-04",
+          "note": "arXiv:2611.11176 仍为 v1；本周复 Monge–Ampère/k-Hessian 结果不处理 Hermitian torsion 与 β-一致误差，继续 open。"
         }
       ]
     },
@@ -3817,8 +3995,8 @@
       "evidence": "official",
       "source_date": "2026-11-15",
       "added_on": "2026-11-20",
-      "updated_on": "2026-11-27",
-      "checked_on": "2026-11-27",
+      "updated_on": "2026-12-04",
+      "checked_on": "2026-12-04",
       "priority": 2,
       "source_ids": [
         "openai26latticestandardmodel",
@@ -3834,7 +4012,8 @@
       "company": "OpenAI",
       "issues": [
         "20261113-20261120",
-        "20261120-20261127"
+        "20261120-20261127",
+        "20261127-20261204"
       ],
       "history": [
         {
@@ -3844,6 +4023,10 @@
         {
           "date": "2026-11-27",
           "note": "本期 OpenAI 仓库新增复杂性/优化 families，但未更新该候选晶格构造的 reflection positivity、连续极限或独立验证状态。"
+        },
+        {
+          "date": "2026-12-04",
+          "note": "arXiv:2610.09093 仍为 v1；本周未见 reflection positivity、连续极限或独立验证的新材料，继续 watch。"
         }
       ]
     },
@@ -3934,8 +4117,8 @@
       "evidence": "theorem",
       "source_date": "2026-11-20",
       "added_on": "2026-11-27",
-      "updated_on": "2026-11-27",
-      "checked_on": "2026-11-27",
+      "updated_on": "2026-12-04",
+      "checked_on": "2026-12-04",
       "priority": 3,
       "source_ids": [
         "gaia26schoenwolfson"
@@ -3949,12 +4132,17 @@
       "next_step": "优先复核 Theorem 1.1 的精确迹空间与 degree 条件，再逐项检查 p>1 中不利 Fourier 模态如何由 p 个平衡条件控制。",
       "company": "",
       "issues": [
-        "20261120-20261127"
+        "20261120-20261127",
+        "20261127-20261204"
       ],
       "history": [
         {
           "date": "2026-11-27",
           "note": "按论文主定理和 §1.4 AI 声明建档；重大问题解决仍标 watch，等待独立审查。"
+        },
+        {
+          "date": "2026-12-04",
+          "note": "arXiv:2611.27966 仍为 v1；未见纠错、撤回或足以替代逐行审查的独立复核，继续 watch。"
         }
       ]
     },
@@ -4084,8 +4272,8 @@
       "evidence": "official",
       "source_date": "2026-11-24",
       "added_on": "2026-11-27",
-      "updated_on": "2026-11-27",
-      "checked_on": "2026-11-27",
+      "updated_on": "2026-12-04",
+      "checked_on": "2026-12-04",
       "priority": 3,
       "source_ids": [
         "openai-math-history-20261124",
@@ -4101,12 +4289,382 @@
       "next_step": "优先重放 families 379/380 的 Comparator，逐项核对允许公理、计算模型、division/rational RAM 范围及论文 headline，再等待独立专家审查。",
       "company": "OpenAI",
       "issues": [
-        "20261120-20261127"
+        "20261120-20261127",
+        "20261127-20261204"
       ],
       "history": [
         {
           "date": "2026-11-27",
           "note": "按固定提交 3344da5 建档；重大声明不因官方发布或 selected Lean 自动升级为 established。"
+        },
+        {
+          "date": "2026-12-04",
+          "note": "openai/math 主分支仍为 3344da5（11-25 合并），11-26 至 12-04 无新 commit、撤回或修订；九项 headline 继续按官方证明声明记录。"
+        }
+      ]
+    },
+    {
+      "id": "khessian-neumann-robin-global-regularity",
+      "title": "k-Hessian 的 Neumann/Robin 全局可解性与正则性",
+      "title_en": "Global Solvability and Regularity for Neumann and Robin k-Hessian Problems",
+      "kind": "result",
+      "status": "preprint",
+      "topics": [
+        "hessian"
+      ],
+      "evidence": "theorem",
+      "source_date": "2026-12-03",
+      "added_on": "2026-12-04",
+      "updated_on": "2026-12-04",
+      "checked_on": "2026-12-04",
+      "priority": 3,
+      "source_ids": [
+        "lyu26khessian-neumann"
+      ],
+      "summary": "Lyu 在一致凸 C^{2,1} 域上建立 k-Hessian Neumann/Robin 问题的 W^{2,p}、C^2 与 C^{2,α} 全局可解性，并给出仅严格 (k−1)-凸边界不足以保证高正则性的反例。",
+      "formulation": "对 σ_k(D²u)=f>0，Neumann 条件为 u_ν=φ+c 且 ∫_Ωu=0，Robin 条件为 u_ν=au+Φ、a>0；Ω 为有界一致凸 C^{2,1} 域，边值为 C^{1,1}。",
+      "known": "连续正密度给唯一 k-凸解且对所有 1<p<∞ 属于 W^{2,p}；若 √ω_f 满足 Dini 条件则解在闭包上 C²；f∈C^α 时为 C^{2,α}。",
+      "gap": "反例只覆盖 3≤k≤n−2、光滑但非凸且边界严格 (k−1)-凸的域，并构造至多 C^{1,1/3} 的解；不能把它读成一致凸假设的必要性定理。",
+      "method": "全局两点梯度估计、比较解、Gårding 锥凹性、边界双法向控制与连续性法。",
+      "relevance": "与网页主人熟悉的 Hessian 方程、边界估计和可解性理论最直接相连，且清楚标出几何边界条件的临界性。",
+      "next_step": "核对 k=2、k=n 的既有端点与文中统一定理的新增范围，并逐项审查从 W^{2,p} 到边界 C² 的 Dini 模块。",
+      "company": "",
+      "issues": [
+        "20261127-20261204"
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "note": "本期按一手来源建档；仅记录论文/官方发布的明确范围，未把摘要阅读写成独立复证。"
+        }
+      ]
+    },
+    {
+      "id": "real-complex-khessian-critical-regularity",
+      "title": "实与复 k-Hessian 的临界内部正则性判据",
+      "title_en": "Critical Interior Regularity Criteria for Real and Complex k-Hessian Equations",
+      "kind": "result",
+      "status": "preprint",
+      "topics": [
+        "hessian"
+      ],
+      "evidence": "theorem",
+      "source_date": "2026-12-03",
+      "added_on": "2026-12-04",
+      "updated_on": "2026-12-04",
+      "checked_on": "2026-12-04",
+      "priority": 3,
+      "source_ids": [
+        "jinliu26-real-complex-khessian"
+      ],
+      "summary": "Jin–Liu–Zhang 给出由径向平均误差刻画的 C^{2,β}/C^{1,1} 内部正则性判据，并在光滑正密度下把 C^{1,α}、α>1−2/k 推至内部光滑。",
+      "formulation": "对实或复 k-Hessian 的连续 admissible 解，闭内球附近的 C^{2,β} 正则性等价于沿一列 r↓0 的径向平均误差为 o(r^{2−2/k})；在 f^{1/k} 正下界且分布 Laplacian 下有界时，同一判据刻画 C^{1,1}。",
+      "known": "光滑正密度且 u∈C^{1,α}_{loc}、α>1−2/k 时得到内部光滑；另有 Dini 与临界 little-Hölder 梯度条件下的估计。",
+      "gap": "结果是内部、局部且依赖 admissibility；不处理边界、退化 Γ_k 近似的一致常数或 Hermitian torsion。",
+      "method": "径向平均误差、临界尺度迭代、实/复 Hessian 比较与改善平坦性。",
+      "relevance": "把实与复 Hessian 正则性放入同一临界阈值框架，可直接用于梳理现有退化密度开放问题的适用边界。",
+      "next_step": "对照 arXiv:2611.11176 的线性二阶—梯度估计，明确哪些正密度假设可组合、哪些 β/退化常数仍不统一。",
+      "company": "",
+      "issues": [
+        "20261127-20261204"
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "note": "本期按一手来源建档；仅记录论文/官方发布的明确范围，未把摘要阅读写成独立复证。"
+        }
+      ]
+    },
+    {
+      "id": "complex-ma-optimal-c2beta",
+      "title": "复 Monge–Ampère 的最优内部 C^{2,β} 估计",
+      "title_en": "Optimal Interior C^{2,β} Estimates for Complex Monge–Ampère",
+      "kind": "result",
+      "status": "preprint",
+      "topics": [
+        "hessian"
+      ],
+      "evidence": "theorem",
+      "source_date": "2026-11-30",
+      "added_on": "2026-12-04",
+      "updated_on": "2026-12-04",
+      "checked_on": "2026-12-04",
+      "priority": 3,
+      "source_ids": [
+        "deng26-complex-ma-optimal"
+      ],
+      "summary": "Deng 等在 f>0、f∈C^β 且 u∈C^{1,α}、α>1−2/n 时证明内部 C^{2,β} 估计；光滑正密度下推出光滑性，并称解决 Błocki–Dinew 问题 24。",
+      "formulation": "对 plurisubharmonic 解 det(u_{i\\bar j})=f，在复维 n 中以 α>1−2/n 为起始正则阈值；若 f^{1/n} 的欧氏 Laplacian 在分布意义下有下界，则另得内部 C^{1,1}。",
+      "known": "该阈值优化 Dinew–Zhang–Zhang 与 Li–Li–Zhang 的 C^{2,β} 估计；作者据此回答 Open Problems in Pluripotential Theory 的 Question 24。",
+      "gap": "本站只核对摘要与问题对应，未独立审计“最优”反例或完整 bootstrap；结果不含退化 f=0 与边界正则性。",
+      "method": "临界 Hölder 尺度上的局部重标度、差分与复 Monge–Ampère 椭圆估计。",
+      "relevance": "直接推进复 Monge–Ampère 内部正则性，并与网页主人的实 Hessian/Monge–Ampère 背景形成清晰方法对照。",
+      "next_step": "核对 α=1−2/n 端点是否有反例或 little-Hölder 替代，并比较同周实/复 k-Hessian 的统一判据。",
+      "company": "",
+      "issues": [
+        "20261127-20261204"
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "note": "本期按一手来源建档；仅记录论文/官方发布的明确范围，未把摘要阅读写成独立复证。"
+        }
+      ]
+    },
+    {
+      "id": "ma-relative-oscillation-w2p",
+      "title": "Monge–Ampère 截面上的尖锐 Hessian 振荡与 W^{2,p}",
+      "title_en": "Sharp Relative Hessian Oscillation and W^{2,p} Regularity on Monge–Ampère Sections",
+      "kind": "result",
+      "status": "preprint",
+      "topics": [
+        "hessian"
+      ],
+      "evidence": "theorem",
+      "source_date": "2026-12-01",
+      "added_on": "2026-12-04",
+      "updated_on": "2026-12-04",
+      "checked_on": "2026-12-04",
+      "priority": 3,
+      "source_ids": [
+        "maldonado26-ma-oscillation"
+      ],
+      "summary": "Maldonado 以截面内密度的相对平均振荡控制 D²u 的相对平均振荡，得到尖锐的尺度阶、VMO→全 p 的局部 W^{2,p}，并识别有界 Hessian 的 Dini 临界。",
+      "formulation": "u∈C¹ 严格凸且为 det D²u=f≥0 的 Aleksandrov 解；若每个内含截面 R 上 δ_R≤ε≤ε_*(n)，则中心截面高度 h 的 Hessian 相对平均振荡由 C(n)(√(h/h₀)+ε) 控制。",
+      "known": "ε≤c_n/p 给出反 Hölder，p^{-1} 阶尖锐；相对 intrinsic VMO 推出任意 1<p<∞ 的局部 W^{2,p}；在指定高度模量下，Dini 条件对所有对应解 Hessian 局部有界充要。",
+      "gap": "这是系列 I 的 v1；尖锐例、后续模块和与经典 Caffarelli 理论的全部接口尚未逐行复核。",
+      "method": "Monge–Ampère 截面归一化、相对均值振荡、反 Hölder 自改善与分布函数迭代。",
+      "relevance": "非常贴近 Monge–Ampère 先验估计核心，把密度振荡到 Hessian 正则性的定量传递写到尖锐尺度。",
+      "next_step": "比较 δ_R 与通常 VMO/BMO 模量的可验证转换，并检查这些估计能否服务于曲率处方中的退化右端。",
+      "company": "",
+      "issues": [
+        "20261127-20261204"
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "note": "本期按一手来源建档；仅记录论文/官方发布的明确范围，未把摘要阅读写成独立复证。"
+        }
+      ]
+    },
+    {
+      "id": "hessian-quotient-keller-osserman",
+      "title": "Hessian 商不等式整解的 Keller–Osserman 型充要条件",
+      "title_en": "A Keller–Osserman Criterion for Entire Hessian Quotient Inequalities",
+      "kind": "result",
+      "status": "preprint",
+      "topics": [
+        "hessian"
+      ],
+      "evidence": "theorem",
+      "source_date": "2026-12-02",
+      "added_on": "2026-12-04",
+      "updated_on": "2026-12-04",
+      "checked_on": "2026-12-04",
+      "priority": 2,
+      "source_ids": [
+        "jiangji26-hessian-quotient-ko"
+      ],
+      "summary": "Jiang–Ji 给出正整 viscosity 解存在的精确积分判据，并回答 Jiang–Chen–Shi 2021 年明确提出的问题。",
+      "formulation": "对 1≤l<k≤n 与连续、非负、单调不减 f，研究 ((σ_k(D²u)/σ_l(D²u))^{1/(k−l)}≥f(u)) 在 R^n 的正整 viscosity 解。",
+      "known": "解存在当且仅当 ∫_1^∞dt/f(t)=∞；证明用辅助一阶方程构造光滑径向障碍，并比较 viscosity 次解与经典上解。",
+      "gap": "这是不等式与整解分类，不处理含 x、Du 的等式估计，也不替换原台账中 D²_pp(1/f)≤0 的梯度凹性条件。",
+      "method": "径向 barrier、Keller–Osserman 积分测试与 viscosity 比较。",
+      "relevance": "给 Hessian 商方程提供清楚的全局可解性边界，也展示怎样把经典半线性积分判据迁移到全非线性算子。",
+      "next_step": "检查等号问题、变号/非单调 f 及更一般锥域上的反例边界。",
+      "company": "",
+      "issues": [
+        "20261127-20261204"
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "note": "本期按一手来源建档；仅记录论文/官方发布的明确范围，未把摘要阅读写成独立复证。"
+        }
+      ]
+    },
+    {
+      "id": "minkowski-all-embedded-surfaces",
+      "title": "任意光滑嵌入曲面的 Minkowski 不等式",
+      "title_en": "Minkowski Inequality for Arbitrary Smooth Embedded Surfaces",
+      "kind": "result",
+      "status": "preprint",
+      "topics": [
+        "convex",
+        "minimal"
+      ],
+      "evidence": "theorem",
+      "source_date": "2026-12-03",
+      "added_on": "2026-12-04",
+      "updated_on": "2026-12-04",
+      "checked_on": "2026-12-04",
+      "priority": 3,
+      "source_ids": [
+        "lili26-minkowski-surfaces"
+      ],
+      "summary": "Li–Li 声明把 ∫|H| 的 Minkowski 型不等式从轴对称 genus-zero 推广到 R³ 中任意亏格、可不连通的光滑闭嵌入曲面，并由此解决 H≥0 曲面的经典 Minkowski 不等式。",
+      "formulation": "各分支以所围区域外法向定向时，(∫_Σ|H|dA)²−16π|Σ|≥(∫_ΣH^-dA)²；因而 (∫|H|)²≥16π|Σ|，光滑情形等号仅圆球。",
+      "known": "无等号分类的基本不等式还覆盖 C^{1,1} 曲面；H≥0 时得到 (∫H)²≥16π|Σ|。作者说明一般情形此前由 Dalphin–Henrot–Masnou–Takahashi 留作开放。",
+      "gap": "这是 v1 的重大解决声明；本站未逐行复核 component function、球面 obstacle、Hilbert 谱不等式和 deficit identity，尚不能写成独立确认或期刊接受。",
+      "method": "高斯映射方向球面上的 Δ+2、支撑/分支计数函数、球面障碍问题、谱不等式与精确亏损恒等式。",
+      "relevance": "直接连接 Minkowski 不等式、平均曲率与非凸/高亏格曲面，可能反哺曲率流和几何稳定性问题。",
+      "next_step": "优先审查 H 改号、高亏格及不连通情形中分支计数函数的弱不等式，再核对 C^{1,1} 逼近与等号刚性。",
+      "company": "",
+      "issues": [
+        "20261127-20261204"
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "note": "本期按一手来源建档；仅记录论文/官方发布的明确范围，未把摘要阅读写成独立复证。"
+        }
+      ]
+    },
+    {
+      "id": "fractional-simons-cone-entire-graphs",
+      "title": "分数周长下 Simons 锥与非仿射整极小图",
+      "title_en": "Fractional Simons Cones and Nonaffine Entire Minimal Graphs",
+      "kind": "result",
+      "status": "preprint",
+      "topics": [
+        "minimal",
+        "variational"
+      ],
+      "evidence": "theorem",
+      "source_date": "2026-12-01",
+      "added_on": "2026-12-04",
+      "updated_on": "2026-12-04",
+      "checked_on": "2026-12-04",
+      "priority": 2,
+      "source_ids": [
+        "delpinowei26-fractional-simons"
+      ],
+      "summary": "del Pino–Wei 在 R^9 中、分数周长指数充分接近 1 时构造光滑非仿射零分数平均曲率整图，其局部极限为经典 BDGG 图。",
+      "formulation": "外部采用渐近 Simons 锥的精确分数极小超曲面，内部在缓慢扩张紧集插入经典核心，经小法向变形得到整图；增长渐近齐次次数趋于 3。",
+      "known": "构造给出分数极小曲面版的高维 Bernstein 反例，并把 Simons 锥外部 foliation 与两个柱锥 Jacobi 场用于匹配。",
+      "gap": "只覆盖 R^9 且 s 充分接近 1；没有给出所有分数指数或临界维数的完整分类。",
+      "method": "inner–outer gluing、Jacobi 场匹配、正全局障碍与加权逆算子。",
+      "relevance": "把经典极小图、奇锥稳定性和非局部变分问题连在一起，是从网页主人 PDE 基础向极小几何拓展的高价值桥梁。",
+      "next_step": "核对 s→1 时统一逆估计与正障碍，并比较其他维数/锥的 Jacobi 谱是否允许同类构造。",
+      "company": "",
+      "issues": [
+        "20261127-20261204"
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "note": "本期按一手来源建档；仅记录论文/官方发布的明确范围，未把摘要阅读写成独立复证。"
+        }
+      ]
+    },
+    {
+      "id": "leray-hopf-lean-formalization",
+      "title": "无外力 Leray–Hopf 非唯一性的 Lean 全链条形式化",
+      "title_en": "End-to-End Lean Formalization of Unforced Leray–Hopf Nonuniqueness",
+      "kind": "ai",
+      "status": "watch",
+      "topics": [
+        "ai",
+        "variational"
+      ],
+      "evidence": "theorem",
+      "source_date": "2026-12-02",
+      "added_on": "2026-12-04",
+      "updated_on": "2026-12-04",
+      "checked_on": "2026-12-04",
+      "priority": 3,
+      "source_ids": [
+        "george26-leray-formal",
+        "blowupzoo26-leray"
+      ],
+      "summary": "George 等声明在 Lean 4 中形式化 Hou–Wang–Yang 的计算机辅助非唯一性证明，覆盖精确自相似 profile、非稳定特征对、解析估计及 117,000 余次数值证书核查。",
+      "formulation": "目标是无外力三维 Navier–Stokes：存在同一紧支初值对应的无穷多个 suitable Leray–Hopf 解；形式化还以 Comparator 对齐独立 statement。",
+      "known": "数值部分使用精确符号/有理算术及可验证浮点与区间算术；论文同时给出 L² 远场替代、显式散度自由 cutoff 和有限秩行列式谱判据三项改造，并公开 BlowupZoo/PDEAtlas/SymLean。",
+      "gap": "本站只核对固定提交中的主 statement/路径，未构建 Lean、审计公理、重算证书或确认自然语言定理与所有形式目标完全等价；因此不把“有 Lean”自动视为独立接受。",
+      "method": "自然语言计算机辅助证明→形式规格→Lean kernel 检查→精确/区间数值证书→Comparator 声明对齐。",
+      "relevance": "这是非线性 PDE、严谨数值与形式化验证的罕见全链条案例，对评估 AI 数学结果的证据层级尤其重要。",
+      "next_step": "固定工具链重放 BlowupZoo，列出 axiom/unsafe 依赖与证书哈希，再逐项对照论文主定理、Comparator 和最终 Lean statement。",
+      "company": "",
+      "issues": [
+        "20261127-20261204"
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "note": "本期按一手来源建档；仅记录论文/官方发布的明确范围，未把摘要阅读写成独立复证。"
+        }
+      ]
+    },
+    {
+      "id": "deepmind-antigravity-literature-verification",
+      "title": "DeepMind Antigravity 的文献数据整理与引用核验工作流",
+      "title_en": "Literature Curation and Citation Verification in Google Antigravity",
+      "kind": "ai",
+      "status": "released",
+      "topics": [
+        "ai"
+      ],
+      "evidence": "official",
+      "source_date": "2026-12-01",
+      "added_on": "2026-12-04",
+      "updated_on": "2026-12-04",
+      "checked_on": "2026-12-04",
+      "priority": 2,
+      "source_ids": [
+        "deepmind26-antigravity-literature"
+      ],
+      "summary": "DeepMind 发布 Dataset Curator、Citation Checker 与 Paper Finder，把跨全文/图表/补充材料的数据抽取、引文存在性与主张支持性核验组织为可追溯科研 agent 流程。",
+      "formulation": "Dataset Curator 在 12 组人工整理基准、1,036 篇论文上评价字段级精确率/召回率；Citation Checker 在 17 篇论文、969 条参考文献上区分书目存在性与 claim entailment；Paper Finder 负责限速、开放全文与补充材料检索。",
+      "known": "官方给出各模块的范围和数值，并明确在付费墙/登录阻断时通知用户而非绕过；工具强调直接链接到原文证据。",
+      "gap": "这些是官方产品与自报基准，不等于对数学定理的语义核验；本站未复现数据集、成本或基准评分。",
+      "method": "脚本化检索级联、结构化抽取、多 agent 批处理、书目解析与语义支持检查，并保留页级来源。",
+      "relevance": "与本站周报的核心要求高度一致：扩大检索同时保留来源、阅读深度和“存在—支持—验证”分层。",
+      "next_step": "在数学周报样本上人工抽查 Citation Checker 的高风险误判，尤其区分摘要支持、定理支持和证明已核验。",
+      "company": "Google DeepMind",
+      "issues": [
+        "20261127-20261204"
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "note": "本期按一手来源建档；仅记录论文/官方发布的明确范围，未把摘要阅读写成独立复证。"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-claude-science-in-claude",
+      "title": "Claude Science 并入 Claude：可审计科研工作台与 reviewer agent",
+      "title_en": "Claude Science Moves into Claude as an Auditable Research Workbench",
+      "kind": "ai",
+      "status": "released",
+      "topics": [
+        "ai"
+      ],
+      "evidence": "official",
+      "source_date": "2026-12-02",
+      "added_on": "2026-12-04",
+      "updated_on": "2026-12-04",
+      "checked_on": "2026-12-04",
+      "priority": 2,
+      "source_ids": [
+        "anthropic26-claude-science-changelog",
+        "anthropic26-claude-science"
+      ],
+      "summary": "Anthropic 把 Claude Science beta 逐步并入 Claude 网页和桌面端，通过 Science plugin 提供文献、计算、artifact 与 reviewer agent 工作流；独立应用将停止访问。",
+      "formulation": "官方描述一个协调 agent 可调用专用 agents，并让 reviewer agent 检查引用、计算和图表—代码一致性；计算可配置在本地、Anthropic 云、实验室 Linux/HPC 或用户集群。",
+      "known": "12 月 2 日 changelog 说明 Pro/Max/Ultra 先行、Team/Enterprise 后续；旧独立应用项目不会自动迁移，普通用户可继续至 12 月 16 日，Enterprise 至 2027-01-08。",
+      "gap": "这是产品可用性与官方工作流说明，不是科研质量的独立验证；生命科学插件的现成领域覆盖也不能直接等同于基础数学研究能力。",
+      "method": "长会话上下文、可复现实验 artifact、可配置执行环境、actor–critic/reviewer 分工与插件化领域工具。",
+      "relevance": "对长期数学研究 agent 的设计有直接启示：主导者、专门 worker、独立 reviewer、可追溯 artifact 和本地/HPC 执行应分层。",
+      "next_step": "实际测试其对数学文献的定理级引用核查与形式化任务，分别记录插件能力、模型能力和人工复核成本。",
+      "company": "Anthropic",
+      "issues": [
+        "20261127-20261204"
+      ],
+      "history": [
+        {
+          "date": "2026-12-04",
+          "note": "本期按一手来源建档；仅记录论文/官方发布的明确范围，未把摘要阅读写成独立复证。"
         }
       ]
     }
