@@ -2,11 +2,11 @@
   "schema_version": 1,
   "title": "研究问题与进展",
   "last_scan": {
-    "checked_on": "2026-12-04",
-    "period_start": "2026-11-27",
-    "period_end": "2026-12-04",
-    "search_start": "2026-11-26",
-    "note": "本期从 11-26 重叠扫描；新增 10 条（数学结果 7 条、AI/科研工作流 3 条），复核 14 条既有记录，实质状态变化 1 条（有限奇集 singular Yamabe：watch→preprint），另记录 KLS v3 与一项旧元数据校正。数学核到方程/几何对象、维数、解类、边界和关键阈值；未逐篇独立复证。AI 区分官方产品、形式化 artifact、作者证明声明与独立重放。",
+    "checked_on": "2026-12-11",
+    "period_start": "2026-12-04",
+    "period_end": "2026-12-11",
+    "search_start": "2026-12-03",
+    "note": "本期从 12-03 重叠扫描；新增 11 条（数学结果 8 条、AI/形式化 3 条），更新 5 条既有记录，实质状态变化 1 条（紧 Hermitian 复 k-Hessian 延伸：open→preprint）。另为一般嵌入曲面 Minkowski 不等式补充两条独立预印本证明链。数学核到对象、维数、假设、解类与关键阈值；未逐篇独立复证。AI 区分官方声明、Lean artifact、axiom debt、benchmark 与独立数学接受。",
     "pending_rechecks": [
       {
         "source_id": "chan25",
@@ -17,6 +17,21 @@
         "source_id": "blowupzoo26-leray",
         "since": "2026-12-04",
         "reason": "需在固定工具链本地构建并审计公理/Comparator/数值证书后，才能把形式化存在升级为独立重放。"
+      },
+      {
+        "source_id": "jinliuzhang26-hermitian-khessian",
+        "since": "2026-12-11",
+        "reason": "需逐行对齐新全局 C^{2,α} 主定理与原 §5.3.2 的 β-一致线性二阶—梯度估计，核对解类、密度正下界和常数依赖。"
+      },
+      {
+        "source_id": "openai-math-four-spheres-20261204",
+        "since": "2026-12-11",
+        "reason": "需重放固定提交的 Lean/Comparator、审计 axiom 闭包，并逐篇区分 existence 主命题与 knotting/monopole/Yamabe/monoid 扩展声明。"
+      },
+      {
+        "source_id": "deepmind-formal-papers-2026",
+        "since": "2026-12-11",
+        "reason": "需抽样本地构建并核对 statement、源论文版本与 megatheorem/axiom 依赖；官方明确预计形式化可能有误。"
       }
     ]
   },
@@ -1081,6 +1096,132 @@
       "version": "official post；2026-12-03 edit",
       "type": "official",
       "read_depth": "2026-12-04：核对可审计 artifact、可配置本地/云/HPC 计算、协调 agent 与 reviewer agent 说明；这些是官方产品描述，未视为独立科研准确性证据。"
+    },
+    "jinliuzhang26-hermitian-khessian": {
+      "title": "Global C^{2,α} estimates for complex k-Hessian equations on compact Hermitian manifolds",
+      "authors": "Xishen Jin · Jiawei Liu · Xi Zhang",
+      "url": "https://arxiv.org/abs/2612.15060v1",
+      "date": "2026-12-09",
+      "version": "v1",
+      "type": "paper",
+      "read_depth": "2026-12-11：核对摘要中的紧 Hermitian、0<α<1、对数密度 C^α 范数及 fixed data 依赖；未逐行核对方程归一化、admissibility、torsion 消项与原问题 β-一致公式。"
+    },
+    "galvezlianzhang26-s3-minkowski": {
+      "title": "The Minkowski problem in the three-sphere",
+      "authors": "José A. Gálvez · Yuanyuan Lian · Kai Zhang",
+      "url": "https://arxiv.org/abs/2612.16597v1",
+      "date": "2026-12-10",
+      "version": "v1",
+      "type": "paper",
+      "read_depth": "2026-12-11：核对摘要中的左不变 Gauss 映射、K>1、平衡条件、存在唯一性范围及 continuity/rigidity/a priori 路线；未逐行复证。"
+    },
+    "sunwangxue26-mcf-multiplicity": {
+      "title": "Multiplicity one for mean curvature flow of surfaces at the first singular time",
+      "authors": "Ao Sun · Zhihan Wang · Jinxin Xue",
+      "url": "https://arxiv.org/abs/2612.16874v1",
+      "date": "2026-12-10",
+      "version": "v1",
+      "type": "paper",
+      "read_depth": "2026-12-11：核对摘要中的闭嵌入曲面、R³、首次奇异时刻、tangent flow multiplicity one 与新 monotonicity formula；这是替代证明，不是新解状态。"
+    },
+    "wangwang26-nonlocal-flatness": {
+      "title": "Improvement of flatness for stationary nonlocal minimal surfaces",
+      "authors": "Kelei Wang · Yuying Wang",
+      "url": "https://arxiv.org/abs/2612.16649v1",
+      "date": "2026-12-10",
+      "version": "v1",
+      "type": "paper",
+      "read_depth": "2026-12-11：核对摘要中的 stationary 非局部对象、half-space density 条件、excess/height/tilt 衰减、切半空间唯一性、锥密度隙与 ε-正则性；未逐行复证。"
+    },
+    "anastasijulinmorini26-anisotropic-capillarity": {
+      "title": "The isoperimetric inequality for anisotropic capillarity outside convex sets",
+      "authors": "Giulia Anastasi · Vesa Julin · Massimiliano Morini",
+      "url": "https://arxiv.org/abs/2612.14760v1",
+      "date": "2026-12-09",
+      "version": "v1",
+      "type": "paper",
+      "read_depth": "2026-12-11：核对摘要中的闭凸障碍、有限周长集、固定体积、最优定向截断 Wulff 形及几何适配 ABP；未逐行复证等号和接触条件。"
+    },
+    "hu26-directional-moments": {
+      "title": "A Brunn--Minkowski inequality for averaged directional moments",
+      "authors": "Yingxiang Hu",
+      "url": "https://arxiv.org/abs/2612.14125v1",
+      "date": "2026-12-09",
+      "version": "v1",
+      "type": "paper",
+      "read_depth": "2026-12-11：核对摘要中的 0<α≤2、球面正测度、原点对称凸体、1/(n+α) 凹性、等价加权 centro-affine Poincaré 及 q∈(n,n+2]；未逐行复证。"
+    },
+    "desilvasavinshahgholian26-tjunction": {
+      "title": "Regularity of T-junctions in the optimal partition problem",
+      "authors": "Daniela De Silva · Ovidiu Savin · Henrik Shahgholian",
+      "url": "https://arxiv.org/abs/2612.13914v1",
+      "date": "2026-12-08",
+      "version": "v1",
+      "type": "paper",
+      "read_depth": "2026-12-11：核对摘要中的三维 tetrahedral blow-up 唯一性、局部 C^{1,α} 锥形变及高维 cylindrical tetrahedral 情形；未逐行复证。"
+    },
+    "gaowan26-gauss-shrinkers": {
+      "title": "Non-spherical self-similar solutions of the α-Gauss curvature flow via bifurcation theory",
+      "authors": "Shanze Gao · Yao Wan",
+      "url": "https://arxiv.org/abs/2612.06789v1",
+      "date": "2026-12-04",
+      "version": "v1",
+      "type": "paper",
+      "read_depth": "2026-12-11：核对摘要中的闭严格凸轴对称 shrinker、每个 ℓ≥3 的分岔值 α_ℓ=1/((ℓ−1)(n+ℓ))、首个非仿射分支与 n=11 侧向变化；未逐行复证 Lyapunov–Schmidt 计算。"
+    },
+    "novagastancu26-log-minkowski": {
+      "title": "High multiplicity for the planar logarithmic Minkowski problem",
+      "authors": "Matteo Novaga · Alina Stancu",
+      "url": "https://arxiv.org/abs/2612.07474v1",
+      "date": "2026-12-04",
+      "version": "v1",
+      "type": "paper",
+      "read_depth": "2026-12-11：核对摘要中的 f_a=1+a cosθ、x 轴反射对称、每个固定 a 有限但随 a→1 多重性无界、扰动稳定性；不属于原点对称 log-BM 不等式的反例。"
+    },
+    "luowei26-mean-width": {
+      "title": "Mean width and the Minkowski inequality for closed embedded surfaces",
+      "authors": "Tianci Luo · Yong Wei",
+      "url": "https://arxiv.org/abs/2612.11337v1",
+      "date": "2026-12-07",
+      "version": "v1",
+      "type": "paper",
+      "read_depth": "2026-12-11：核对摘要中的闭连通嵌入 C^{1,1} 曲面、固定面积下总绝对平均曲率极小、等号圆球及 outward-minimizing hull/mean width 路线；未逐行复证。"
+    },
+    "fogagnolomazzieri26-total-mean-curvature": {
+      "title": "A sharp total mean curvature inequality in R³",
+      "authors": "Mattia Fogagnolo · Lorenzo Mazzieri",
+      "url": "https://arxiv.org/abs/2612.06586v1",
+      "date": "2026-12-03",
+      "version": "v1",
+      "type": "paper",
+      "read_depth": "2026-12-11：核对摘要中的 R³ 有界光滑开集、尖锐总平均曲率不等式、圆球等号及对 mean-convex Minkowski 的推论；未逐行复证，作为重叠扫描补充独立证明链。"
+    },
+    "openai-math-four-spheres-20261204": {
+      "title": "OpenAI Math repository history — exotic four-spheres and the smooth Poincaré conjecture",
+      "authors": "OpenAI",
+      "url": "https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/history.md",
+      "date": "2026-12-04",
+      "version": "fixed commit 231fff3d84657fd4e36282e32c099d048bbe6b68; merged 2026-12-05 UTC",
+      "type": "official",
+      "read_depth": "2026-12-11：核对 history 的 family 381、六篇文稿标题、两类构造路线与 Lean 所声称的存在性主命题；未构建 Lean、未审计 Comparator/axioms，也未把该主命题外推为六篇全文形式化。"
+    },
+    "deepmind-formal-papers-2026": {
+      "title": "Formal Papers & PaperLib / formal-papers-2026",
+      "authors": "Google DeepMind",
+      "url": "https://github.com/google-deepmind/formal-papers/blob/main/README.md",
+      "date": "2026-12-05",
+      "version": "root README checked 2026-12-11; 2026 shard at c246d1e245a0861a8d634a5f65ae431adfae14a0",
+      "type": "official",
+      "read_depth": "2026-12-11：核对 AI 生成、Lean kernel 无 sorry、PaperLib/megatheorem 私有公理、formalization.yaml axiom 清单、单篇构建方法及“expect mistakes/not an audit/not officially supported product”警示；抽查 12-10 提交的批量增删更新。"
+    },
+    "liuwangpan26-mlpbench": {
+      "title": "MLP-Bench: Towards End-to-End Formal Research Assistance in Machine Learning Theory",
+      "authors": "Yaowenqi Liu · Ruida Wang · Rui Pan · Yuxing Liu · Yifan Hao · Tong Zhang",
+      "url": "https://arxiv.org/abs/2612.11740v1",
+      "date": "2026-10-18",
+      "version": "v1；本期从 2026-12 分类页检出，按 arXiv 页面保留原提交日期",
+      "type": "paper",
+      "read_depth": "2026-12-11：核对摘要中的 360 题/16 主题/11 模型、forward 三项任务、最高 27.5% BEq、专用 prover 0% 与 Lean-checked refutation 的 backward 优势；未复现实验。"
     }
   },
   "entries": [
@@ -1430,8 +1571,8 @@
       "evidence": "explicit",
       "source_date": "2026-10-06",
       "added_on": "2026-10-09",
-      "updated_on": "2026-12-04",
-      "checked_on": "2026-12-04",
+      "updated_on": "2026-12-11",
+      "checked_on": "2026-12-11",
       "priority": 3,
       "source_ids": [
         "lu26",
@@ -1440,7 +1581,8 @@
         "openai-lbm-intro-20261016",
         "openai-lbm-lean-20261016",
         "openai-lbm-comparator-20261016",
-        "openai-repo-20261113"
+        "openai-repo-20261113",
+        "novagastancu26-log-minkowski"
       ],
       "summary": "一般原点对称情形的声明已有对应 Lean 主声明及核对配置；本站仍未完成独立重放。",
       "formulation": "原点对称凸体的对数 Minkowski 组合是否满足 $V(K+_{0,\\lambda}L)\\geq V(K)^{1-\\lambda}V(L)^\\lambda$？",
@@ -1457,7 +1599,8 @@
         "20261106-20261113",
         "20261113-20261120",
         "20261120-20261127",
-        "20261127-20261204"
+        "20261127-20261204",
+        "20261204-20261211"
       ],
       "history": [
         {
@@ -1487,6 +1630,10 @@
         {
           "date": "2026-12-04",
           "note": "openai/math 主分支仍停在固定提交 3344da5，history 无 log-BM 修订；Lu 稿仍为 v3，本站仍未重放 Comparator，继续 watch。"
+        },
+        {
+          "date": "2026-12-11",
+          "note": "平面非原点对称 log-Minkowski 出现任意高多重性；它说明去掉中心对称后的唯一性边界，但不是原点对称 log-Brunn–Minkowski 不等式的反例。OpenAI 原 Lean/Comparator 仍未在本站重放。"
         }
       ]
     },
@@ -3338,8 +3485,8 @@
       "evidence": "explicit",
       "source_date": "2026-11-08",
       "added_on": "2026-11-13",
-      "updated_on": "2026-12-04",
-      "checked_on": "2026-12-04",
+      "updated_on": "2026-12-11",
+      "checked_on": "2026-12-11",
       "priority": 3,
       "source_ids": [
         "huangzhang26complexhessian"
@@ -3356,7 +3503,8 @@
         "20261106-20261113",
         "20261113-20261120",
         "20261120-20261127",
-        "20261127-20261204"
+        "20261127-20261204",
+        "20261204-20261211"
       ],
       "history": [
         {
@@ -3374,6 +3522,10 @@
         {
           "date": "2026-12-04",
           "note": "arXiv:2611.11176 仍为 v1；本周实/复 k-Hessian 内部正则性要求正密度或局部条件，未给退化 Γ_k 正近似的统一二阶—梯度常数，继续 open。"
+        },
+        {
+          "date": "2026-12-11",
+          "note": "新 Hermitian 全局估计使用对数密度 C^α 框架，未处理 ψ 可消失时 ψ+ε 正近似的一致常数；退化密度问题继续 open。"
         }
       ]
     },
@@ -3382,32 +3534,34 @@
       "title": "线性二阶—梯度估计能否扩展到紧 Hermitian 流形？",
       "title_en": "Can the Linear Hessian–Gradient Estimate Be Extended to Compact Hermitian Manifolds?",
       "kind": "question",
-      "status": "open",
+      "status": "preprint",
       "topics": [
         "hessian"
       ],
       "evidence": "explicit",
       "source_date": "2026-11-08",
       "added_on": "2026-11-13",
-      "updated_on": "2026-12-04",
-      "checked_on": "2026-12-04",
+      "updated_on": "2026-12-11",
+      "checked_on": "2026-12-11",
       "priority": 2,
       "source_ids": [
-        "huangzhang26complexhessian"
+        "huangzhang26complexhessian",
+        "jinliuzhang26-hermitian-khessian"
       ],
-      "summary": "作者明确提出把 Kähler 情形的最大值原理推广到带 torsion 的紧 Hermitian 背景。",
+      "summary": "Jin–Liu–Zhang 已给出紧 Hermitian 流形上复 k-Hessian 的全局 C^{2,α} 估计；原问题获得预印本层面的肯定路线，但精确 β-一致线性公式仍待逐行对齐。",
       "formulation": "在紧 Hermitian 流形上，对非退化复 k-Hessian 方程，能否得到同样的 sup λ_1≤C(1+sup|∇u|^2)^{1/2}，且误差常数对证明中的小参数 β 一致？",
-      "known": "Hermitian 情形中梯度 Bochner 项已有控制框架，但 torsion 会在 Codazzi 恒等式和最大特征值计算中引入额外三阶项。",
-      "gap": "核心是保持误差对 β 的统一性，才能先固定比较距离再选择附近光滑容许函数；现有消项不足。",
+      "known": "新稿声明 0<α<1 时，全局 C^{2,α} 估计只依赖对数密度的 C^α 范数和固定数据，直接覆盖带 torsion 的紧 Hermitian 背景。",
+      "gap": "摘要层面没有列出原 §5.3.2 的 β-一致最大特征值公式、归一化和 admissibility；本站尚未逐行确认新估计是否以同一中间命题实现。",
       "method": "重排 torsion 三阶项、寻找修正辅助函数或新的凹性配方，并与 Hermitian Hessian 估计的既有 torsion 结构对照。",
       "relevance": "扩展会把方法从 Kähler 几何推进到更广泛复几何背景，并检验线性梯度依赖是否依赖 Kähler 消项。",
-      "next_step": "逐项展开 Hermitian 最大特征值公式，按 β 次序标记不可吸收项，再尝试引入 torsion-corrected test function。",
+      "next_step": "对照新稿主定理与原 §5.3.2，列出解类、密度正下界、常数依赖和 torsion 三阶项，确认是否严格蕴含原线性二阶—梯度估计。",
       "company": "",
       "issues": [
         "20261106-20261113",
         "20261113-20261120",
         "20261120-20261127",
-        "20261127-20261204"
+        "20261127-20261204",
+        "20261204-20261211"
       ],
       "history": [
         {
@@ -3425,6 +3579,10 @@
         {
           "date": "2026-12-04",
           "note": "arXiv:2611.11176 仍为 v1；本周复 Monge–Ampère/k-Hessian 结果不处理 Hermitian torsion 与 β-一致误差，继续 open。"
+        },
+        {
+          "date": "2026-12-11",
+          "note": "arXiv:2612.15060v1 声明紧 Hermitian 复 k-Hessian 的全局 C^{2,α} 估计，原开放问题提升为 preprint；精确 β-一致线性公式仍列为定理级对齐事项。"
         }
       ]
     },
@@ -4272,8 +4430,8 @@
       "evidence": "official",
       "source_date": "2026-11-24",
       "added_on": "2026-11-27",
-      "updated_on": "2026-12-04",
-      "checked_on": "2026-12-04",
+      "updated_on": "2026-12-11",
+      "checked_on": "2026-12-11",
       "priority": 3,
       "source_ids": [
         "openai-math-history-20261124",
@@ -4290,7 +4448,8 @@
       "company": "OpenAI",
       "issues": [
         "20261120-20261127",
-        "20261127-20261204"
+        "20261127-20261204",
+        "20261204-20261211"
       ],
       "history": [
         {
@@ -4300,6 +4459,10 @@
         {
           "date": "2026-12-04",
           "note": "openai/math 主分支仍为 3344da5（11-25 合并），11-26 至 12-04 无新 commit、撤回或修订；九项 headline 继续按官方证明声明记录。"
+        },
+        {
+          "date": "2026-12-11",
+          "note": "openai/math 主分支更新到 231fff3d（family 381），但 11-24 families 379/380 未见撤回或修订；本站仍未重放其 selected Lean，继续 watch。"
         }
       ]
     },
@@ -4496,27 +4659,34 @@
       "evidence": "theorem",
       "source_date": "2026-12-03",
       "added_on": "2026-12-04",
-      "updated_on": "2026-12-04",
-      "checked_on": "2026-12-04",
+      "updated_on": "2026-12-11",
+      "checked_on": "2026-12-11",
       "priority": 3,
       "source_ids": [
-        "lili26-minkowski-surfaces"
+        "lili26-minkowski-surfaces",
+        "luowei26-mean-width",
+        "fogagnolomazzieri26-total-mean-curvature"
       ],
-      "summary": "Li–Li 声明把 ∫|H| 的 Minkowski 型不等式从轴对称 genus-zero 推广到 R³ 中任意亏格、可不连通的光滑闭嵌入曲面，并由此解决 H≥0 曲面的经典 Minkowski 不等式。",
+      "summary": "Li–Li 的一般嵌入曲面不等式现有两条独立近同期证明链补充：Luo–Wei 用 outward-minimizing hull 与 mean width 处理闭连通 C^{1,1} 曲面，Fogagnolo–Mazzieri处理 R³ 有界光滑开集。",
       "formulation": "各分支以所围区域外法向定向时，(∫_Σ|H|dA)²−16π|Σ|≥(∫_ΣH^-dA)²；因而 (∫|H|)²≥16π|Σ|，光滑情形等号仅圆球。",
-      "known": "无等号分类的基本不等式还覆盖 C^{1,1} 曲面；H≥0 时得到 (∫H)²≥16π|Σ|。作者说明一般情形此前由 Dalphin–Henrot–Masnou–Takahashi 留作开放。",
-      "gap": "这是 v1 的重大解决声明；本站未逐行复核 component function、球面 obstacle、Hilbert 谱不等式和 deficit identity，尚不能写成独立确认或期刊接受。",
+      "known": "三份预印本的表述并不完全相同：Li–Li 给出带 H^- 修正并允许不连通；Luo–Wei强调闭连通 C^{1,1} 与固定面积极小化；Fogagnolo–Mazzieri以有界光滑开集表述。共同推论是 mean-convex 情形的尖锐 Minkowski 不等式。",
+      "gap": "独立路线提高可信度，但仍需对齐平均曲率归一化、连通性、边界正则性、定向与等号分类；均为预印本，本站未逐行复证。",
       "method": "高斯映射方向球面上的 Δ+2、支撑/分支计数函数、球面障碍问题、谱不等式与精确亏损恒等式。",
       "relevance": "直接连接 Minkowski 不等式、平均曲率与非凸/高亏格曲面，可能反哺曲率流和几何稳定性问题。",
-      "next_step": "优先审查 H 改号、高亏格及不连通情形中分支计数函数的弱不等式，再核对 C^{1,1} 逼近与等号刚性。",
+      "next_step": "制作三份主定理条件矩阵，先核对 H 的 convention 与是否允许多分支/多边界分量，再比较 hull 面积损失、mean-width 与球面障碍两条 proof mechanism。",
       "company": "",
       "issues": [
-        "20261127-20261204"
+        "20261127-20261204",
+        "20261204-20261211"
       ],
       "history": [
         {
           "date": "2026-12-04",
           "note": "本期按一手来源建档；仅记录论文/官方发布的明确范围，未把摘要阅读写成独立复证。"
+        },
+        {
+          "date": "2026-12-11",
+          "note": "新增 Luo–Wei 与 Fogagnolo–Mazzieri 两条独立预印本证明链；对象和正则性范围不同，状态仍为 preprint，不升级为期刊确认。"
         }
       ]
     },
@@ -4667,7 +4837,408 @@
           "note": "本期按一手来源建档；仅记录论文/官方发布的明确范围，未把摘要阅读写成独立复证。"
         }
       ]
+    },
+    {
+      "added_on": "2026-12-11",
+      "updated_on": "2026-12-11",
+      "checked_on": "2026-12-11",
+      "company": "",
+      "issues": [
+        "20261204-20261211"
+      ],
+      "id": "s3-minkowski-left-gauss-map",
+      "title": "三维球面中的 Minkowski 问题：左不变 Gauss 映射",
+      "title_en": "The Minkowski Problem in S³ via the Left-Invariant Gauss Map",
+      "kind": "result",
+      "status": "preprint",
+      "topics": [
+        "convex",
+        "hessian"
+      ],
+      "evidence": "theorem",
+      "source_date": "2026-12-10",
+      "priority": 3,
+      "source_ids": [
+        "galvezlianzhang26-s3-minkowski"
+      ],
+      "summary": "Gálvez–Lian–Zhang 给出 S³ 上严格凸球面 prescribed Gauss curvature 的充要平衡条件与平移唯一性，条件形式与 R³ 经典 Minkowski 问题相同。",
+      "formulation": "对光滑 Kcal:S²→(1,∞)，存在严格凸球面 Σ⊂S³ 使 K=Kcal∘η，当且仅当 ∫_{S²}v/Kcal(v)dA=0；解在左平移下唯一。",
+      "known": "η(p)=p^{-1}N(p) 是把 S³ 视为单位四元数 Lie 群后的左不变 Gauss 映射；偶 Kcal 自动满足平衡条件。",
+      "gap": "只覆盖 Kcal>1 的光滑数据与严格凸球面；未覆盖阈值 K=1、弱测度数据、非球拓扑或其他空间形式。",
+      "method": "连续性方法；线性化 Gálvez–Mira index rigidity 得到 openness，Miranda–Nirenberg 型先验估计给 closedness。",
+      "relevance": "与网页主人的 Minkowski/Monge–Ampère 背景直接相连，并把欧氏支撑函数方法推进到曲率背景和 Lie 群 Gauss 映射。",
+      "next_step": "逐项核对 K>1 在 ellipticity、convexity 与先验估计中的作用，并测试 K↓1、低正则密度和其他空间形式。",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "note": "按 v1 摘要和主声明建档；未独立复证 continuity method 与唯一性输入。"
+        }
+      ]
+    },
+    {
+      "added_on": "2026-12-11",
+      "updated_on": "2026-12-11",
+      "checked_on": "2026-12-11",
+      "company": "",
+      "issues": [
+        "20261204-20261211"
+      ],
+      "id": "mcf-first-singularity-multiplicity-monotonicity",
+      "title": "首次奇异时刻 multiplicity one 的新单调公式证明",
+      "title_en": "A New Monotonicity Proof of Multiplicity One at the First MCF Singularity",
+      "kind": "result",
+      "status": "preprint",
+      "topics": [
+        "flows"
+      ],
+      "evidence": "theorem",
+      "source_date": "2026-12-10",
+      "priority": 2,
+      "source_ids": [
+        "sunwangxue26-mcf-multiplicity"
+      ],
+      "summary": "Sun–Wang–Xue 为 R³ 中闭嵌入曲面 MCF 的首次奇异时刻 tangent flow multiplicity one 给出基于新单调公式的替代证明。",
+      "formulation": "若 M_t 是 R³ 中光滑闭嵌入曲面的 mean curvature flow，则首次奇异时刻的 tangent flows 具有 multiplicity one。",
+      "known": "该结论已有 Bamler–Kleiner 证明；本稿贡献是新的 19 页单调公式路线，而不是重新定义结论范围。",
+      "gap": "摘要未说明新公式是否延伸到更高维、非首次奇异时刻、弱流或提供定量收敛率。",
+      "method": "为曲面 MCF 构造新的 monotonicity formula，并据此排除高重数 tangent flow。",
+      "relevance": "新单调量可能比原全局正则性框架更容易与曲率估计、稳定性和奇异模型分类结合。",
+      "next_step": "抽取单调量、等号情形和误差项，检查其对 ambient curvature、高维与近柱状 singularity 的可迁移性。",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "note": "按 v1 建档并明确标为已知定理的新证明，不记为开放问题状态变化。"
+        }
+      ]
+    },
+    {
+      "added_on": "2026-12-11",
+      "updated_on": "2026-12-11",
+      "checked_on": "2026-12-11",
+      "company": "",
+      "issues": [
+        "20261204-20261211"
+      ],
+      "id": "stationary-nonlocal-minimal-flatness",
+      "title": "驻定非局部极小曲面的平坦改进与密度隙",
+      "title_en": "Improvement of Flatness and a Density Gap for Stationary Nonlocal Minimal Surfaces",
+      "kind": "result",
+      "status": "preprint",
+      "topics": [
+        "minimal",
+        "variational"
+      ],
+      "evidence": "theorem",
+      "source_date": "2026-12-10",
+      "priority": 3,
+      "source_ids": [
+        "wangwang26-nonlocal-flatness"
+      ],
+      "summary": "Wang–Wang 在 half-space density 条件下得到 density excess、height 与 tilt 的定量衰减，进而证明 tangent half-space 唯一、局部光滑和 ε-正则性。",
+      "formulation": "对 stationary nonlocal minimal surface，若一点满足半空间密度条件，则边界在该点附近光滑且切半空间唯一；stationary cones 还存在密度隙。",
+      "known": "结果把 Naber–Valtorta 的 L² approximation/Reifenberg 路线与变分 blow-up 相结合。",
+      "gap": "stationary 类弱于 minimizing 但仍有变分结构；摘要未给分数参数、维数及常数的全部依赖，也不自动分类所有非平坦锥。",
+      "method": "L² approximation、Reifenberg iteration、variational blow-up、cone density gap。",
+      "relevance": "与前期分数 Simons 锥和整图构造形成互补：一边制造非平坦全局对象，一边刻画半空间附近的刚性。",
+      "next_step": "核对 density ratio 的归一化和参数一致性，比较 density gap 与已知非局部锥的阈值，并检查是否给出奇异集维数后果。",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "note": "按 v1 摘要建档；未把半空间条件外推为一般 stationary surface 的全局正则性。"
+        }
+      ]
+    },
+    {
+      "added_on": "2026-12-11",
+      "updated_on": "2026-12-11",
+      "checked_on": "2026-12-11",
+      "company": "",
+      "issues": [
+        "20261204-20261211"
+      ],
+      "id": "anisotropic-capillarity-convex-obstacle",
+      "title": "凸障碍外各向异性毛细能的尖锐等周不等式",
+      "title_en": "Sharp Anisotropic Capillarity Isoperimetry Outside Convex Obstacles",
+      "kind": "result",
+      "status": "preprint",
+      "topics": [
+        "variational",
+        "convex"
+      ],
+      "evidence": "theorem",
+      "source_date": "2026-12-09",
+      "priority": 3,
+      "source_ids": [
+        "anastasijulinmorini26-anisotropic-capillarity"
+      ],
+      "summary": "Anastasi–Julin–Morini 证明固定体积下，闭凸障碍外的各向异性毛细能由最优定向、支撑于超平面的截断 Wulff 形给出尖锐下界。",
+      "formulation": "对非空内部的闭凸障碍外有限周长集，anisotropic capillary energy 不低于同体积的 optimally oriented truncated Wulff shape。",
+      "known": "这把 2026 年各向同性结果推广到各向异性，并给出同样适用于各向同性情形的更短证明。",
+      "gap": "摘要未展示 anisotropy 的椭圆性、接触角、障碍非光滑性与等号分类的全部技术假设。",
+      "method": "以适应障碍几何的支撑函数替代 affine supporting functions 的新 ABP 变体。",
+      "relevance": "把 fully nonlinear ABP、凸几何、自由边界与 capillarity 直接连起来，是从 Hessian PDE 向变分几何扩展的自然桥梁。",
+      "next_step": "逐行核对 ABP contact set 与 Wulff calibration，分析稳定性亏损、非凸障碍和空间形式推广。",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "note": "按 v1 摘要建档；尖锐性与等号仍待主定理级核对。"
+        }
+      ]
+    },
+    {
+      "added_on": "2026-12-11",
+      "updated_on": "2026-12-11",
+      "checked_on": "2026-12-11",
+      "company": "",
+      "issues": [
+        "20261204-20261211"
+      ],
+      "id": "brunn-minkowski-directional-moments",
+      "title": "平均方向矩的 Brunn–Minkowski 与加权 centro-affine Poincaré",
+      "title_en": "Brunn–Minkowski for Averaged Directional Moments and Weighted Centro-Affine Poincaré",
+      "kind": "result",
+      "status": "preprint",
+      "topics": [
+        "convex"
+      ],
+      "evidence": "theorem",
+      "source_date": "2026-12-09",
+      "priority": 3,
+      "source_ids": [
+        "hu26-directional-moments"
+      ],
+      "summary": "Hu 对 0<α≤2 的方向矩权重证明 J^{1/(n+α)} 在原点对称凸体 Minkowski 加法下凹，并得到等价的尖锐加权 centro-affine Poincaré 不等式。",
+      "formulation": "W(x)=∫_{S^{n−1}}|⟨x,u⟩|^αdη(u)，J(K)=∫_K W；对原点对称 K,L，J^{1/(n+α)} 沿 Minkowski 加法凹。",
+      "known": "常数为 n+α−1，适用于偶函数；A=I 时覆盖 n<q≤n+2 的 q-th dual quermassintegrals 并给等号刻画。",
+      "gap": "范围受 α≤2 与中心对称限制；尚不清楚是否可扩展到更大 q、非偶扰动或 log-Minkowski 型插值。",
+      "method": "将 Brunn–Minkowski 凹性等价化为加权 centro-affine Poincaré 谱不等式。",
+      "relevance": "连接凸体加法、谱隙、dual quermassintegrals 与 Minkowski 问题，可为稳定性和 flow 单调量提供新的二次型。",
+      "next_step": "核对等价变分的归一化和 equality modes，研究 α=2 端点、α>2 失败机制及 deficit stability。",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "note": "按 v1 摘要建档；未逐行复证谱不等式及等号分类。"
+        }
+      ]
+    },
+    {
+      "added_on": "2026-12-11",
+      "updated_on": "2026-12-11",
+      "checked_on": "2026-12-11",
+      "company": "",
+      "issues": [
+        "20261204-20261211"
+      ],
+      "id": "optimal-partition-tjunction-regularity",
+      "title": "最优分割 T-junction 的 blow-up 唯一性与正则性",
+      "title_en": "Blow-Up Uniqueness and Regularity at T-Junctions in Optimal Partitions",
+      "kind": "result",
+      "status": "preprint",
+      "topics": [
+        "variational"
+      ],
+      "evidence": "theorem",
+      "source_date": "2026-12-08",
+      "priority": 3,
+      "source_ids": [
+        "desilvasavinshahgholian26-tjunction"
+      ],
+      "summary": "De Silva–Savin–Shahgholian 在三维 tetrahedral junction 证明 blow-up 唯一，并推出自由边界局部是 tetrahedral cone 的 C^{1,α} 形变。",
+      "formulation": "若三维最优分割点至少有一个 tetrahedral-symmetric blow-up，则该 blow-up 唯一，邻域自由边界为 tetrahedral cone 的 C^{1,α} deformation；高维还处理 cylindrical tetrahedral blow-up。",
+      "known": "结果处理高阶多相 junction，而不仅是两相光滑 free boundary。",
+      "gap": "前提是已有一个 tetrahedral blow-up；没有在摘要中给出此类点的存在/分类、全部 junction 类型或更高阶光滑性。",
+      "method": "blow-up uniqueness、锥附近改进与 free-boundary regularity iteration。",
+      "relevance": "这是自由边界中“锥分类—唯一 blow-up—定量正则性”范式的核心样本，可与极小锥和 MCF tangent-flow 唯一性对照。",
+      "next_step": "提取控制 tetrahedral cone 非退化性的线性化谱条件，并比较 epiperimetric/Łojasiewicz 型机制。",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "note": "按 v1 摘要建档；只记录条件性局部正则结论。"
+        }
+      ]
+    },
+    {
+      "added_on": "2026-12-11",
+      "updated_on": "2026-12-11",
+      "checked_on": "2026-12-11",
+      "company": "",
+      "issues": [
+        "20261204-20261211"
+      ],
+      "id": "gauss-curvature-flow-bifurcation-shrinkers",
+      "title": "α-Gauss 曲率流非球自相似收缩子的分岔",
+      "title_en": "Bifurcation of Nonspherical Self-Similar Shrinkers for the α-Gauss Curvature Flow",
+      "kind": "result",
+      "status": "preprint",
+      "topics": [
+        "flows",
+        "convex"
+      ],
+      "evidence": "theorem",
+      "source_date": "2026-12-04",
+      "priority": 3,
+      "source_ids": [
+        "gaowan26-gauss-shrinkers"
+      ],
+      "summary": "Gao–Wan 从球面在离散参数 α_ℓ 处分岔出闭、严格凸、轴对称且非椭球的 α-Gauss 曲率流 shrinkers，并发现 n=11 的分支方向改变。",
+      "formulation": "对每个球谐次数 ℓ≥3，在 α_ℓ=1/((ℓ−1)(n+ℓ)) 处存在从球面分出的实解析非球 shrinker 分支；首个非仿射值 α*=1/(2(n+3))。",
+      "known": "当 1≤n≤10，首分支位于 α<α*；n≥11 时位于 α>α*，故高维在 α* 上方已有非球轴对称收缩子。",
+      "gap": "目前为轴对称局部分岔；未给全局分支、非轴对称分类、稳定性或所有 α 的唯一性图景。",
+      "method": "球面线性化、球谐谱、Lyapunov–Schmidt/解析分岔与高阶系数符号计算。",
+      "relevance": "直接服务曲率流刚性边界：它定位球面唯一性可能失效的精确谱值，并与 Minkowski 型椭圆方程共享支撑函数结构。",
+      "next_step": "复核三阶分岔系数和 n=11 变号，计算分支的线性稳定性，并搜索非轴对称同谱分支。",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "note": "重叠扫描补录 v1；按局部分岔范围记录，不外推为完整 shrinker 分类。"
+        }
+      ]
+    },
+    {
+      "added_on": "2026-12-11",
+      "updated_on": "2026-12-11",
+      "checked_on": "2026-12-11",
+      "company": "",
+      "issues": [
+        "20261204-20261211"
+      ],
+      "id": "planar-log-minkowski-high-multiplicity",
+      "title": "平面 log-Minkowski 的任意高多重性",
+      "title_en": "Arbitrarily High Multiplicity in the Planar Logarithmic Minkowski Problem",
+      "kind": "result",
+      "status": "preprint",
+      "topics": [
+        "convex",
+        "hessian"
+      ],
+      "evidence": "theorem",
+      "source_date": "2026-12-04",
+      "priority": 3,
+      "source_ids": [
+        "novagastancu26-log-minkowski"
+      ],
+      "summary": "Novaga–Stancu 对 f_a(θ)=1+a cosθ 构造随 a→1 数目无界的光滑严格凸、仅关于 x 轴反射对称的解，并证明多重性在小对称扰动下保持。",
+      "formulation": "每个固定 0<a<1 的反射对称解数有限，但至少为 (√7/(2π))log(1/(1−a))−C；除离散临界参数外，小对称扰动仍保持多重性。",
+      "known": "这与平面原点对称 log-Minkowski 的唯一性形成鲜明边界。",
+      "gap": "不是中心对称 log-Brunn–Minkowski 不等式的反例；尚未覆盖一般非对称密度的全局解数分类或高维。",
+      "method": "将平面方程化为带参数 ODE/边值问题，分析分支与临界参数并做扰动稳定性。",
+      "relevance": "精确展示“中心对称”在 log-Minkowski 唯一性中的结构作用，也为曲率方程分岔和多解提供可计算模型。",
+      "next_step": "核对解数下界的零点计数与临界集离散性，比较 α-Gauss shrinker 分岔并探索高维轴对称对应物。",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "note": "重叠扫描补录 v1；同时明确其不改变一般原点对称 log-BM 声明的核验状态。"
+        }
+      ]
+    },
+    {
+      "added_on": "2026-12-11",
+      "updated_on": "2026-12-11",
+      "checked_on": "2026-12-11",
+      "company": "OpenAI",
+      "issues": [
+        "20261204-20261211"
+      ],
+      "id": "openai-exotic-four-spheres-family381",
+      "title": "OpenAI family 381：exotic 4-sphere 与光滑 Poincaré 重大声明",
+      "title_en": "OpenAI Family 381: Exotic Four-Spheres and the Smooth Poincaré Claim",
+      "kind": "ai",
+      "status": "watch",
+      "topics": [
+        "ai",
+        "conformal"
+      ],
+      "evidence": "official",
+      "source_date": "2026-12-04",
+      "priority": 3,
+      "source_ids": [
+        "openai-math-four-spheres-20261204"
+      ],
+      "summary": "OpenAI 仓库新增六篇 exotic four-sphere 文稿，并称配套 Lean 证明建立“存在与标准 S⁴ 同胚但不同胚的光滑四维流形”。",
+      "formulation": "family 381 声称以 Khovanov homology 与 nonabelian monopoles 两条路线构造 exotic four-spheres，并延伸到 smooth knotting、Yamabe invariant 与 connected-sum monoid。",
+      "known": "固定提交 231fff3d 于 12 月 5 日合并；history 明确列出六篇文稿，但只把配套 Lean 的范围描述为 exotic S⁴ 存在性主命题。",
+      "gap": "本站未构建 Lean、审计 axiom/Comparator 或对齐六篇论文；一个存在性 formalization 不能自动验证 knotting、monopole、Yamabe 与 monoid 的全部自然语言结论，也没有独立共同体确认。",
+      "method": "大模型生成多篇相互关联文稿，并为选定 top-line existence statement 提供 Lean artifact。",
+      "relevance": "这是 AI 数学证据分层的极端压力测试：四维光滑拓扑 headline 很大，形式主命题覆盖范围却必须逐项拆开。",
+      "next_step": "固定提交重放 Lean，列出最终 declaration 与 axiom 闭包；逐篇制作 claim-to-formalization 矩阵，并跟踪外部拓扑专家审查、修订或撤回。",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "note": "按 OpenAI 固定提交建档为 watch；不因官方发布或 Lean 存在性主命题标为已解决/established。"
+        }
+      ]
+    },
+    {
+      "added_on": "2026-12-11",
+      "updated_on": "2026-12-11",
+      "checked_on": "2026-12-11",
+      "company": "Google DeepMind",
+      "issues": [
+        "20261204-20261211"
+      ],
+      "id": "deepmind-formal-papers-paperlib",
+      "title": "DeepMind Formal Papers / PaperLib：大规模 AI 生成 Lean 语料与可见公理债务",
+      "title_en": "DeepMind Formal Papers and PaperLib: AI-Generated Lean at Scale with Visible Axiom Debt",
+      "kind": "ai",
+      "status": "released",
+      "topics": [
+        "ai"
+      ],
+      "evidence": "official",
+      "source_date": "2026-12-05",
+      "priority": 3,
+      "source_ids": [
+        "deepmind-formal-papers-2026"
+      ],
+      "summary": "DeepMind 公开 Formal Papers 与共享 PaperLib，提供跨年份论文的独立 Lean 4 包、缓存和公理审计命令；官方同时明确这些形式化由 AI 自主生成且预计存在误述。",
+      "formulation": "单篇项目无 sorry 并由 Lean kernel 检查，但缺失背景理论可通过带标签的 megatheorem 私有公理进入依赖；formalization.yaml 记录 axiom union。",
+      "known": "根 README 声称 12 月 5 日初始发布 PaperLib 和约 25k formalized papers；2026 shard 12 月 10 日仍在大批增删更新，说明 corpus 是动态实验 artifact。",
+      "gap": "kernel 检查不保证定义/statement 与原论文等价；megatheorem 是未证输入，仓库也明确“not an audit”且不是受支持 Google 产品。数量不能替代逐篇 statement/axiom/version 对齐。",
+      "method": "AI 自动形式化、共享背景库、每篇独立 Lake 包、cache build、axiom/linter/module checks 与 discrepancy issue 流程。",
+      "relevance": "为数学周报提供可操作的核验模板：固定版本、构建、声明对齐、公理闭包和源论文版本必须分别记录。",
+      "next_step": "从本台账相关论文抽样稀疏 checkout，运行 lake build 与 axioms，人工对齐主定理；记录误述率、megatheorem 债务和版本滞后。",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "note": "按官方 GitHub README 与固定 shard 提交建档；released 仅表示公开仓库存在，不背书单篇形式化正确性。"
+        }
+      ]
+    },
+    {
+      "added_on": "2026-12-11",
+      "updated_on": "2026-12-11",
+      "checked_on": "2026-12-11",
+      "company": "",
+      "issues": [
+        "20261204-20261211"
+      ],
+      "id": "mlp-bench-formal-research-assistance",
+      "title": "MLP-Bench：面向理论研究“构造—审稿”全链条的 Lean 基准",
+      "title_en": "MLP-Bench for End-to-End Formal Construction and Review in ML Theory",
+      "kind": "ai",
+      "status": "preprint",
+      "topics": [
+        "ai"
+      ],
+      "evidence": "theorem",
+      "source_date": "2026-10-18",
+      "priority": 2,
+      "source_ids": [
+        "liuwangpan26-mlpbench"
+      ],
+      "summary": "MLP-Bench 用 360 题、16 个机器学习理论主题评测自然语言到 Lean、Lean 证明及错误定位，结果显示 forward construction 仍很弱，而带 Lean 反证的 backward review 更可靠。",
+      "formulation": "11 个模型中 autoformalization 的最高双向等价通过率为 27.5%，遗漏隐含假设是主要错误；专用 prover 在定理证明子任务为 0%，错误定位借助 Lean-checked refutation 更有效。",
+      "known": "基准把研究助手拆为 forward construction 与 backward verification，而不是只测竞赛题答案。",
+      "gap": "这是 ML theory 范围的作者自报 benchmark，未复现实验；0% 与 27.5% 只适用于其任务、模型和评分，不可外推为所有数学研究能力。",
+      "method": "gold Lean statements、双向等价评分、Lean kernel 检查及首个错误步骤的可验证反证。",
+      "relevance": "直接支持本站的方法论：定义问题和补全隐含假设是瓶颈，verifier 应优先寻找可核验反例/失败步骤，而不是重复生成整份证明。",
+      "next_step": "复现实验并按 PDE/几何题型扩展；分别测 statement equivalence、proof completion、counterexample localization 和人工审稿时间。",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "note": "本期从 2026-12 分类页检出，保留 arXiv 页面原提交日期 2026-10-18；按预印本 benchmark 建档。"
+        }
+      ]
     }
   ]
 }
-
