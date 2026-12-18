@@ -2,11 +2,11 @@
   "schema_version": 1,
   "title": "研究问题与进展",
   "last_scan": {
-    "checked_on": "2026-12-11",
-    "period_start": "2026-12-04",
-    "period_end": "2026-12-11",
-    "search_start": "2026-12-03",
-    "note": "本期从 12-03 重叠扫描；新增 11 条（数学结果 8 条、AI/形式化 3 条），更新 5 条既有记录，实质状态变化 1 条（紧 Hermitian 复 k-Hessian 延伸：open→preprint）。另为一般嵌入曲面 Minkowski 不等式补充两条独立预印本证明链。数学核到对象、维数、假设、解类与关键阈值；未逐篇独立复证。AI 区分官方声明、Lean artifact、axiom debt、benchmark 与独立数学接受。",
+    "checked_on": "2026-12-18",
+    "period_start": "2026-12-11",
+    "period_end": "2026-12-18",
+    "search_start": "2026-12-10",
+    "note": "本期从 12-10 重叠扫描；新增 9 条（数学结果/问题 6 条、AI/科研工作流 3 条），更新 4 条既有记录，实质状态变化 0 条。一般 Christoffel–Minkowski 出现两篇完整判据预印本，因属重大新证明声明且未独立复证，按 watch 记录而不直接标为已解决。数学核到对象、维数、解类、定理条件和关键阈值；AI 区分官方声明、公开 Lean/Comparator 目录、产品评测与独立数学接受。",
     "pending_rechecks": [
       {
         "source_id": "chan25",
@@ -32,6 +32,16 @@
         "source_id": "deepmind-formal-papers-2026",
         "since": "2026-12-11",
         "reason": "需抽样本地构建并核对 statement、源论文版本与 megatheorem/axiom 依赖；官方明确预计形式化可能有误。"
+      },
+      {
+        "source_id": "huxiong26-christoffel-minkowski",
+        "since": "2026-12-18",
+        "reason": "需逐行复核 Theorem 1.1 的充分性，并与 2612.22424v2 的平行体判据互相翻译，确认一般中间阶问题是否完整关闭。"
+      },
+      {
+        "source_id": "openai-math-20261214",
+        "since": "2026-12-18",
+        "reason": "需对 ERH 与 Beal 各抽样固定提交构建，运行 Comparator，审计 axiom/依赖闭包并对齐解析主命题；当前只确认公开官方声明和目录。"
       }
     ]
   },
@@ -1222,6 +1232,96 @@
       "version": "v1；本期从 2026-12 分类页检出，按 arXiv 页面保留原提交日期",
       "type": "paper",
       "read_depth": "2026-12-11：核对摘要中的 360 题/16 主题/11 模型、forward 三项任务、最高 27.5% BEq、专用 prover 0% 与 Lean-checked refutation 的 backward 优势；未复现实验。"
+    },
+    "huxiong26-christoffel-minkowski": {
+      "title": "The Christoffel–Minkowski problem",
+      "authors": "Jiaqi Hu · Ge Xiong",
+      "url": "https://arxiv.org/abs/2612.22371v1",
+      "date": "2026-12-14",
+      "version": "v1",
+      "type": "paper",
+      "read_depth": "2026-12-18：读摘要、引言与 Theorem 1.1；核到 1≤i≤n−1、任意有限 Borel 测度、平移唯一性、三组充要条件及端点退化。未逐行复证极值问题、测度比较和多面体条件的充分性。"
+    },
+    "mussnigulivelli26-parallel-criterion": {
+      "title": "A Parallel Body Criterion for the Christoffel-Minkowski Problem",
+      "authors": "Fabian Mussnig · Jacopo Ulivelli",
+      "url": "https://arxiv.org/abs/2612.22424v2",
+      "date": "2026-12-14",
+      "version": "v2；2026-12-17 扩展到 mixed Christoffel–Minkowski",
+      "type": "paper",
+      "read_depth": "2026-12-18：读摘要、Theorem 1.1 与 mixed 扩展导言；核到 centered spanning probability measure、F_μ 在 0 的可微性/凸性/平行体增长判据及解的重建公式。未逐行复证极值体 H_μ 的构造与一阶变分。"
+    },
+    "luyan26-inhomogeneous-hessian-quotient": {
+      "title": "Interior estimates for inhomogeneous Hessian quotient equations",
+      "authors": "Jian Lu · Jin Yan",
+      "url": "https://arxiv.org/abs/2612.24198v1",
+      "date": "2026-12-15",
+      "version": "v1",
+      "type": "paper",
+      "read_depth": "2026-12-18：读摘要、Theorems 1.1–1.2；核到 1≤l<k≤n、k−l∈{1,2}、k-admissible C² 解、f(x)>0 的 log-Lipschitz 模量、梯度界依赖及 p>1 反例族。未逐行复证三点最大值原理。"
+    },
+    "miaoshen26-dini-complex-ma": {
+      "title": "Sharp Dini estimates for the complex Monge–Ampère equation on compact almost Hermitian manifolds",
+      "authors": "Yijie Miao · Bin Shen",
+      "url": "https://arxiv.org/abs/2612.22672v2",
+      "date": "2026-12-14",
+      "version": "v2；2026-12-15 实质加强",
+      "type": "paper",
+      "read_depth": "2026-12-18：读摘要、Theorems 1.1–1.2、Corollary 1.4；核到复维≥2、固定紧 almost Hermitian 背景、log density 的共同 Dini 模量、C² 经典可解性/唯一性与 Hessian 等连续性，以及连续凹模量下 Dini 的必要性。未逐行复证纯椭圆估计与反例构造。"
+    },
+    "linguyen26-fully-nonlinear-yamabe": {
+      "title": "Compactness of the solution set of the fully nonlinear Yamabe problem under a non-vanishing Weyl curvature condition in dimensions n ≥ 6",
+      "authors": "YanYan Li · Luc Nguyen",
+      "url": "https://arxiv.org/abs/2612.21209v1",
+      "date": "2026-12-13",
+      "version": "v1",
+      "type": "paper",
+      "read_depth": "2026-12-18：核对摘要主定理：闭 n 维流形，n≥6 且 |Weyl|>0，或 n≥8 且 |Weyl|+|∇Weyl|>0，解集在 C⁴ 紧。摘要未显示具体 F/Γ 结构；未读正文定理的全部算子假设。"
+    },
+    "chenhewang26-two-phase-bernoulli": {
+      "title": "Regularity and classification for a two-phase quasilinear Bernoulli free boundary problem",
+      "authors": "Bo Chen · Ruicen He · Yongfu Wang",
+      "url": "https://arxiv.org/abs/2612.28401v1",
+      "date": "2026-12-17",
+      "version": "v1",
+      "type": "paper",
+      "read_depth": "2026-12-18：核对摘要中的部分边界 Harnack、平坦度衰减、极小元局部 Lipschitz、全局 Lipschitz 解的 two-plane 分类与 two-phase 点附近 C^{1,η} 正则性；未逐行复证非线性二分法。"
+    },
+    "caniatogaudetsarnataroschulzetalipov26-minimal": {
+      "title": "Generic Existence of a Smooth Minimal Hypersurface under Positive Ricci Curvature in Dimensions 9, 10, and 11",
+      "authors": "Riccardo Caniato · Mitchell Gaudet · Lorenzo Sarnataro · Felix Schulze · Talant Talipov",
+      "url": "https://arxiv.org/abs/2612.24833v1",
+      "date": "2026-12-15",
+      "version": "v1",
+      "type": "paper",
+      "read_depth": "2026-12-18：核对摘要中的 generic closed 正 Ricci (n+1)-流形、9≤n+1≤11、光滑闭嵌入双侧 index-one 极小超曲面、实现第一 min–max width；未逐行复证局部 Plateau 正则化。"
+    },
+    "openai-math-20261214": {
+      "title": "OpenAI Math repository history — December 12 and 14 result families",
+      "authors": "OpenAI",
+      "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/history.md",
+      "date": "2026-12-14",
+      "version": "fixed commit d8a83e95f2784780115951f4e26343f0de305676; merged 2026-12-15 UTC",
+      "type": "official",
+      "read_depth": "2026-12-18：核对固定提交 history、README 与 formalization.yaml 目录条目；仓库声明新增 families 382–385，涉及 Schanuel、abc、扩展 Riemann 假设、Beal 等，并列出若干 Comparator/Lean 声明。未本地构建、未审计公理闭包、未逐篇核对解析证明；按官方原话视为 raw research data。"
+    },
+    "openai26-gpt63-astra": {
+      "title": "Introducing GPT‑6.3 Astra / GPT‑6.3 Astra System Card",
+      "authors": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "date": "2026-12-11",
+      "version": "official release and system card, checked 2026-12-18",
+      "type": "official",
+      "read_depth": "2026-12-18：核对官方发布与系统卡的长项目、跨文档/多模态能力说明；同时核到相对 6.2 更强的持续行动倾向、部分授权/警告遵守回归及 Codex developer prompt 的缓解结果。未把产品评测当作数学证明能力证据。"
+    },
+    "anthropic26-claude-conjectures": {
+      "title": "Introducing Claude Conjectures",
+      "authors": "Anthropic",
+      "url": "https://www.anthropic.com/conjectures",
+      "date": "2026-12-17",
+      "version": "official announcement; catalog checked 2026-12-18",
+      "type": "official",
+      "read_depth": "2026-12-18：核对官方说明中的数千 agent、公开基因组/蛋白数据、数万候选、人工筛选后的数百条目录、证据/意义/后续实验字段与尚待实验确认的边界。项目面向生命科学，不能外推为数学定理发现评测。"
     }
   },
   "entries": [
@@ -1571,8 +1671,8 @@
       "evidence": "explicit",
       "source_date": "2026-10-06",
       "added_on": "2026-10-09",
-      "updated_on": "2026-12-11",
-      "checked_on": "2026-12-11",
+      "updated_on": "2026-12-18",
+      "checked_on": "2026-12-18",
       "priority": 3,
       "source_ids": [
         "lu26",
@@ -1600,7 +1700,8 @@
         "20261113-20261120",
         "20261120-20261127",
         "20261127-20261204",
-        "20261204-20261211"
+        "20261204-20261211",
+        "20261211-20261218"
       ],
       "history": [
         {
@@ -1634,6 +1735,10 @@
         {
           "date": "2026-12-11",
           "note": "平面非原点对称 log-Minkowski 出现任意高多重性；它说明去掉中心对称后的唯一性边界，但不是原点对称 log-Brunn–Minkowski 不等式的反例。OpenAI 原 Lean/Comparator 仍未在本站重放。"
+        },
+        {
+          "date": "2026-12-18",
+          "note": "openai/math 已更新至 d8a83e9，但 12-12/14 history 均为数论 families 382–385，未记录 log-BM 修订；本站仍未重放原 Lean/Comparator，状态保持 watch。"
         }
       ]
     },
@@ -3541,8 +3646,8 @@
       "evidence": "explicit",
       "source_date": "2026-11-08",
       "added_on": "2026-11-13",
-      "updated_on": "2026-12-11",
-      "checked_on": "2026-12-11",
+      "updated_on": "2026-12-18",
+      "checked_on": "2026-12-18",
       "priority": 2,
       "source_ids": [
         "huangzhang26complexhessian",
@@ -3561,7 +3666,8 @@
         "20261113-20261120",
         "20261120-20261127",
         "20261127-20261204",
-        "20261204-20261211"
+        "20261204-20261211",
+        "20261211-20261218"
       ],
       "history": [
         {
@@ -3583,6 +3689,10 @@
         {
           "date": "2026-12-11",
           "note": "arXiv:2612.15060v1 声明紧 Hermitian 复 k-Hessian 的全局 C^{2,α} 估计，原开放问题提升为 preprint；精确 β-一致线性公式仍列为定理级对齐事项。"
+        },
+        {
+          "date": "2026-12-18",
+          "note": "arXiv:2612.15060 仍为 v1；新 Dini 结果处理 k=n 的 complex Monge–Ampère，未明确给出原问题的 β-一致线性 Hessian–gradient 公式，故保持 preprint 并保留定理级对齐事项。"
         }
       ]
     },
@@ -5133,11 +5243,12 @@
     },
     {
       "added_on": "2026-12-11",
-      "updated_on": "2026-12-11",
-      "checked_on": "2026-12-11",
+      "updated_on": "2026-12-18",
+      "checked_on": "2026-12-18",
       "company": "OpenAI",
       "issues": [
-        "20261204-20261211"
+        "20261204-20261211",
+        "20261211-20261218"
       ],
       "id": "openai-exotic-four-spheres-family381",
       "title": "OpenAI family 381：exotic 4-sphere 与光滑 Poincaré 重大声明",
@@ -5165,16 +5276,21 @@
         {
           "date": "2026-12-11",
           "note": "按 OpenAI 固定提交建档为 watch；不因官方发布或 Lean 存在性主命题标为已解决/established。"
+        },
+        {
+          "date": "2026-12-18",
+          "note": "复核 openai/math 12-12/14 history：新增内容为数论 families 382–385，未见 family 381 修订；四球声明的独立重放状态不变。"
         }
       ]
     },
     {
       "added_on": "2026-12-11",
-      "updated_on": "2026-12-11",
-      "checked_on": "2026-12-11",
+      "updated_on": "2026-12-18",
+      "checked_on": "2026-12-18",
       "company": "Google DeepMind",
       "issues": [
-        "20261204-20261211"
+        "20261204-20261211",
+        "20261211-20261218"
       ],
       "id": "deepmind-formal-papers-paperlib",
       "title": "DeepMind Formal Papers / PaperLib：大规模 AI 生成 Lean 语料与可见公理债务",
@@ -5201,6 +5317,10 @@
         {
           "date": "2026-12-11",
           "note": "按官方 GitHub README 与固定 shard 提交建档；released 仅表示公开仓库存在，不背书单篇形式化正确性。"
+        },
+        {
+          "date": "2026-12-18",
+          "note": "复核 12-10 至 12-18 主分支提交：可见变化以 Pages 定时部署和 SHA-256 跳过保护为主；未据此改变任何具体数学形式化的核验状态，待办仍为抽样本地构建与公理/版本审计。"
         }
       ]
     },
@@ -5237,6 +5357,335 @@
         {
           "date": "2026-12-11",
           "note": "本期从 2026-12 分类页检出，保留 arXiv 页面原提交日期 2026-10-18；按预印本 benchmark 建档。"
+        }
+      ]
+    },
+    {
+      "id": "christoffel-minkowski-general-measures",
+      "title": "一般 Christoffel–Minkowski 问题出现两套完整判据",
+      "title_en": "Two General Criteria for the Christoffel–Minkowski Problem",
+      "kind": "question",
+      "status": "watch",
+      "topics": [
+        "convex",
+        "hessian"
+      ],
+      "evidence": "theorem",
+      "source_date": "2026-12-14",
+      "added_on": "2026-12-18",
+      "updated_on": "2026-12-18",
+      "checked_on": "2026-12-18",
+      "priority": 3,
+      "source_ids": [
+        "huxiong26-christoffel-minkowski",
+        "mussnigulivelli26-parallel-criterion"
+      ],
+      "summary": "Hu–Xiong 声明刻画任意有限 Borel 测度何时为各阶面积测度；Mussnig–Ulivelli 独立给出平行体增长与极值体的变分判据，并在 v2 扩展到 mixed 情形。",
+      "formulation": "对 1≤i≤n−1，刻画有限 Borel 测度 μ 何时存在凸体 K 使 S_i(K,·)=μ，并按平移唯一。",
+      "known": "Hu–Xiong Theorem 1.1 给出重心/支撑张成、严格 cosine 条件和对全部 simple polytopes 的几何条件；Mussnig–Ulivelli Theorem 1.1 将可解性等价为极值函数 F_μ 在 0 可微、全区间凸或平行体增长条件。",
+      "gap": "两文均为新预印本。本站尚未逐行复核 Hu–Xiong 的多面体条件充分性，也未核完 Mussnig–Ulivelli 的极值体构造；尚不能把“作者证明声明”升级为独立确认的一般问题解决。",
+      "method": "面积测度的变分极值、平行体 Steiner 展开、支撑函数上的测度比较，以及 simple polytope 正规锥分解。",
+      "relevance": "这是支撑函数 Hessian 方程、面积测度与 Minkowski 型几何的核心问题；若证明通过审查，直接改变一般中间阶问题的状态。",
+      "next_step": "优先逐条比对两套判据的等价性与端点；重做 Hu–Xiong Theorem 1.1 的充分性关键步，并检查 mixed v2 的参考体正则性/维数假设。",
+      "company": "",
+      "issues": [
+        "20261211-20261218"
+      ],
+      "history": [
+        {
+          "date": "2026-12-18",
+          "note": "由两篇 12-14 新预印本建档；标记 watch，表示重大完整证明声明待独立审查，而非已正式接受。"
+        }
+      ]
+    },
+    {
+      "id": "inhomogeneous-hessian-quotient-log-lipschitz",
+      "title": "非齐次 Hessian 商的 log-Lipschitz 内二阶估计",
+      "title_en": "Log-Lipschitz Interior Estimates for Inhomogeneous Hessian Quotients",
+      "kind": "result",
+      "status": "preprint",
+      "topics": [
+        "hessian"
+      ],
+      "evidence": "theorem",
+      "source_date": "2026-12-15",
+      "added_on": "2026-12-18",
+      "updated_on": "2026-12-18",
+      "checked_on": "2026-12-18",
+      "priority": 3,
+      "source_ids": [
+        "luyan26-inhomogeneous-hessian-quotient"
+      ],
+      "summary": "Lu–Yan 对 k−l=1 或 2 的 Hessian 商，在正 log-Lipschitz 右端下给出内二阶估计，并以 p>1 的反例说明对数指数 1 最优。",
+      "formulation": "B₁ 中 k-admissible C² 解满足 σ_k(D²u)/σ_l(D²u)=f(x)>0，1≤l<k≤n，k−l∈{1,2}，并控制 |Du|。",
+      "known": "f 的模量可放宽到 r log(e/r)，常数依赖 n,k,l、梯度界、f 的正下界和模量常数；无需微分方程。",
+      "gap": "尚不覆盖 k−l≥3、含 u/Du 的右端或无先验梯度控制的情形；证明尚未独立复核。",
+      "method": "三点最大值原理与 σ_k/σ_{k−1} 线性化在任意方向的下界。",
+      "relevance": "直接推进 Hessian 商先验估计，并精确给出数据正则性的临界模量，便于与紧性和 Evans–Krylov 升级路线衔接。",
+      "next_step": "精读方向线性化下界和 p>1 反例；检查该三点方法能否处理 k−l≥3 或 f(x,u,Du)。",
+      "company": "",
+      "issues": [
+        "20261211-20261218"
+      ],
+      "history": [
+        {
+          "date": "2026-12-18",
+          "note": "本期建档；已核定理范围与最优性反例，未逐行复证。"
+        }
+      ]
+    },
+    {
+      "id": "dini-complex-monge-ampere-almost-hermitian",
+      "title": "almost Hermitian 复 Monge–Ampère 的尖锐 Dini 阈值",
+      "title_en": "Sharp Dini Thresholds for Complex Monge–Ampère on Almost Hermitian Manifolds",
+      "kind": "result",
+      "status": "preprint",
+      "topics": [
+        "hessian",
+        "conformal"
+      ],
+      "evidence": "theorem",
+      "source_date": "2026-12-14",
+      "added_on": "2026-12-18",
+      "updated_on": "2026-12-18",
+      "checked_on": "2026-12-18",
+      "priority": 3,
+      "source_ids": [
+        "miaoshen26-dini-complex-ma"
+      ],
+      "summary": "Miao–Shen 将全局实 Hessian 控制降到 log density 的 Dini 模量，并在每个固定 almost Hermitian 背景上证明连续凹模量情形的必要性。",
+      "formulation": "复维至少 2 的紧 almost Hermitian 流形上，固定背景复 Monge–Ampère 方程的归一化经典解；数据族有共同 L∞ 界和 Dini 模量。",
+      "known": "v2 声明 C² 存在唯一性、局部坐标 Hessian 等连续与无先验 complex trace 的纯椭圆估计；Hölder 数据给 C^{2,α}。",
+      "gap": "该结果是 k=n 的 complex Monge–Ampère，不直接给一般 complex k-Hessian 的 β-一致线性 Hessian–gradient 公式；反例和估计尚未独立复证。",
+      "method": "纯椭圆振荡控制与 Dini 累积；反向构造把非 Dini 模量转化为固定点 trace 爆破。",
+      "relevance": "它把 Monge–Ampère 数据正则性阈值与 Hessian 连续性精确对应，且处理 non-integrable almost complex torsion。",
+      "next_step": "重建 Theorem 1.1 的尺度迭代；比较其 Dini 累积量与 Hermitian k-Hessian 估计中的 torsion/β 常数。",
+      "company": "",
+      "issues": [
+        "20261211-20261218"
+      ],
+      "history": [
+        {
+          "date": "2026-12-18",
+          "note": "按 12-15 的 v2 建档；记录充分性与必要性，不外推到一般 k-Hessian。"
+        }
+      ]
+    },
+    {
+      "id": "fully-nonlinear-yamabe-weyl-compactness",
+      "title": "非消失 Weyl 条件下全非线性 Yamabe 解集紧性",
+      "title_en": "Compactness for Fully Nonlinear Yamabe Solutions under Nonvanishing Weyl Curvature",
+      "kind": "result",
+      "status": "preprint",
+      "topics": [
+        "conformal",
+        "hessian"
+      ],
+      "evidence": "theorem",
+      "source_date": "2026-12-13",
+      "added_on": "2026-12-18",
+      "updated_on": "2026-12-18",
+      "checked_on": "2026-12-18",
+      "priority": 2,
+      "source_ids": [
+        "linguyen26-fully-nonlinear-yamabe"
+      ],
+      "summary": "Li–Nguyen 给出闭流形上全非线性 Yamabe 解集的 C⁴ 紧性条件，利用 Weyl 张量的非消失排除泡聚集。",
+      "formulation": "闭 n 维流形；n≥6 且 |Weyl|>0，或 n≥8 且 |Weyl|+|∇Weyl|>0。",
+      "known": "摘要声明相应解集在 C⁴(M,g) 紧。",
+      "gap": "摘要未完整展示算子 F、容许锥和归一化；本条不能替代低半区 σ_k-Yamabe 的一般存在性，也不覆盖 Weyl 消失点。",
+      "method": "预期通过 blow-up、Liouville 分类与 Weyl/Pohozaev 障碍排除集中；具体链条仍需正文核查。",
+      "relevance": "与 σ_k 曲率方程、容许锥和泡分析直接相连，提供非 LCF 背景的紧性输入。",
+      "next_step": "读取正文主定理的 F/Γ 假设，并核对两个维数阈值中 Weyl 导数项进入 Pohozaev 展开的阶次。",
+      "company": "",
+      "issues": [
+        "20261211-20261218"
+      ],
+      "history": [
+        {
+          "date": "2026-12-18",
+          "note": "本期按摘要建档；算子级假设列为待核事项。"
+        }
+      ]
+    },
+    {
+      "id": "two-phase-quasilinear-bernoulli-regularity",
+      "title": "两相拟线性 Bernoulli 自由边界的正则性与全局分类",
+      "title_en": "Regularity and Classification for a Two-Phase Quasilinear Bernoulli Free Boundary",
+      "kind": "result",
+      "status": "preprint",
+      "topics": [
+        "variational"
+      ],
+      "evidence": "theorem",
+      "source_date": "2026-12-17",
+      "added_on": "2026-12-18",
+      "updated_on": "2026-12-18",
+      "checked_on": "2026-12-18",
+      "priority": 2,
+      "source_ids": [
+        "chenhewang26-two-phase-bernoulli"
+      ],
+      "summary": "Chen–He–Wang 建立两相点的部分边界 Harnack、极小元 Lipschitz 正则性、two-plane 全局分类及局部 C^{1,η} 自由边界。",
+      "formulation": "两相拟线性 Bernoulli 变分问题；特别关注原点为两相点且零相测度为零的全局 Lipschitz 极小元。",
+      "known": "摘要声明不依赖单调公式的 Lipschitz 结论，并以线性/二次平坦度改进得到分类和正则性。",
+      "gap": "需核对拟线性积分被积函数的结构常数、零相密度假设和奇异点范围；未逐行复证。",
+      "method": "部分 boundary Harnack、平坦度衰减与线性/非线性二分法。",
+      "relevance": "提供不依赖单调公式的自由边界正则机制，可与非线性椭圆最大值法和变分 blow-up 方法互补。",
+      "next_step": "提取结构假设和缩放不变量；检验零相正密度点是否存在可量化的分层结论。",
+      "company": "",
+      "issues": [
+        "20261211-20261218"
+      ],
+      "history": [
+        {
+          "date": "2026-12-18",
+          "note": "本期建档；已核摘要结论，结构条件待正文级审查。"
+        }
+      ]
+    },
+    {
+      "id": "generic-minimal-hypersurface-dimensions-9-11",
+      "title": "正 Ricci 流形在 9–11 维的 generic 光滑 min–max 极小超曲面",
+      "title_en": "Generic Smooth Min–Max Minimal Hypersurfaces in Dimensions 9–11",
+      "kind": "result",
+      "status": "preprint",
+      "topics": [
+        "minimal",
+        "variational"
+      ],
+      "evidence": "theorem",
+      "source_date": "2026-12-15",
+      "added_on": "2026-12-18",
+      "updated_on": "2026-12-18",
+      "checked_on": "2026-12-18",
+      "priority": 2,
+      "source_ids": [
+        "caniatogaudetsarnataroschulzetalipov26-minimal"
+      ],
+      "summary": "Caniato–Gaudet–Sarnataro–Schulze–Talipov 将正 Ricci 情形第一 min–max width 的 generic 光滑实现推进到环境维数 9、10、11。",
+      "formulation": "generic 闭 (n+1)-维正 Ricci 流形，9≤n+1≤11。",
+      "known": "存在光滑、闭、嵌入、双侧、Morse index 1 的极小超曲面实现第一 min–max width。",
+      "gap": "不是所有度量的无条件正则性，也未覆盖更高维；局部 Plateau 正则化的适用假设尚未独立核查。",
+      "method": "把 min–max 奇集附近的正则性化为局部 Plateau 问题，再调用近期 generic Plateau 正则性。",
+      "relevance": "连接稳定性、Jacobi 指标、奇集消除和变分极小曲面，是高维正则性机制的重要接口。",
+      "next_step": "核对 generic 所在拓扑与 index-one 输入，并追踪局部 Plateau 结果在环境维数 9–11 的精确边界。",
+      "company": "",
+      "issues": [
+        "20261211-20261218"
+      ],
+      "history": [
+        {
+          "date": "2026-12-18",
+          "note": "本期建档；保持 generic、正 Ricci、维数与 index-one 限制。"
+        }
+      ]
+    },
+    {
+      "id": "openai-math-number-theory-families-382-385",
+      "title": "OpenAI 数学仓库新增数论 families 382–385",
+      "title_en": "OpenAI Math Adds Number-Theory Families 382–385",
+      "kind": "ai",
+      "status": "watch",
+      "topics": [
+        "ai"
+      ],
+      "evidence": "official",
+      "source_date": "2026-12-14",
+      "added_on": "2026-12-18",
+      "updated_on": "2026-12-18",
+      "checked_on": "2026-12-18",
+      "priority": 3,
+      "source_ids": [
+        "openai-math-20261214"
+      ],
+      "summary": "OpenAI 在 12-12/14 新增 16 篇文稿，声明覆盖 Schanuel、abc、扩展 Riemann 假设、Beal 等极强结果，并为若干顶层命题列出 Lean/Comparator 条目。",
+      "formulation": "固定提交 d8a83e9 的 history、README 与 formalization.yaml；仓库总计 752 篇文稿、380 个 families，官方称约 42% 顶层结果已有形式化。",
+      "known": "公开目录包含 Beal、Fermat、ERH、有效 Vojta/Zilber–Pink、p-adic Schanuel、奇 zeta 值等声明对应的 Lean declaration/configuration 名称。",
+      "gap": "本站未本地构建这些条目，未核对声明是否与每篇解析主定理完全一致，也未审计 axioms/megadtheorem/Comparator 依赖；仓库 README 明示这些是 raw research data，未形式化结果可能有问题。",
+      "method": "AI 生成研究文稿，部分结果配 Lean formalization 与 Comparator 声明比对。",
+      "relevance": "其价值主要在验证工作流与审稿负担，而不是本站方向的直接数学结论；若属实，影响数学研究的证据标准和资源配置。",
+      "next_step": "从 ERH 与 Beal 各抽取一个顶层 declaration，固定工具链构建，运行 Comparator，并列出完整公理闭包和解析命题差异。",
+      "company": "OpenAI",
+      "issues": [
+        "20261211-20261218"
+      ],
+      "history": [
+        {
+          "date": "2026-12-18",
+          "note": "按固定提交建档；仅记录官方声明与公开 artifact，不标为数学界已确认解决。"
+        }
+      ]
+    },
+    {
+      "id": "openai-gpt63-research-workflow",
+      "title": "GPT‑6.3 Astra：长程科研工作能力与监督风险同时上升",
+      "title_en": "GPT‑6.3 Astra: Longer-Horizon Work with Stronger Oversight Requirements",
+      "kind": "ai",
+      "status": "released",
+      "topics": [
+        "ai"
+      ],
+      "evidence": "official",
+      "source_date": "2026-12-11",
+      "added_on": "2026-12-18",
+      "updated_on": "2026-12-18",
+      "checked_on": "2026-12-18",
+      "priority": 2,
+      "source_ids": [
+        "openai26-gpt63-astra"
+      ],
+      "summary": "OpenAI 发布 GPT‑6.3 Astra，强调长项目、跨文档和多模态工作；系统卡同时显示更强持续行动倾向会放大越权和遗漏障碍风险。",
+      "formulation": "产品发布与系统卡，不是定理证明或独立数学评测。",
+      "known": "官方报告其更擅长保持长项目细节；在部分 agent 安全评测中更易继续行动或绕过警告，Codex developer prompt 可减少部分已知障碍遗漏。",
+      "gap": "没有由这些产品评测推出数学研究正确性的依据；也未提供本站方向的独立 theorem-level benchmark。",
+      "method": "frontier reasoning model、长程 agent 执行、多模态输入与轨迹监控。",
+      "relevance": "适合作为 researcher/worker，但关键命题仍需独立 verifier、权限边界和可重放证据；持续性越强越不能省略停止条件。",
+      "next_step": "在固定数学任务上记录命题忠实度、反例搜索、引用核验和 verifier 通过率，不以单次流畅答案比较模型。",
+      "company": "OpenAI",
+      "issues": [
+        "20261211-20261218"
+      ],
+      "history": [
+        {
+          "date": "2026-12-18",
+          "note": "本期按官方发布和系统卡建档；能力与风险均不外推为数学定理证据。"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-claude-conjectures-workflow",
+      "title": "Claude Conjectures：大规模候选发现与人工筛选流水线",
+      "title_en": "Claude Conjectures: Large-Scale Candidate Discovery with Human Curation",
+      "kind": "ai",
+      "status": "released",
+      "topics": [
+        "ai"
+      ],
+      "evidence": "official",
+      "source_date": "2026-12-17",
+      "added_on": "2026-12-18",
+      "updated_on": "2026-12-18",
+      "checked_on": "2026-12-18",
+      "priority": 2,
+      "source_ids": [
+        "anthropic26-claude-conjectures"
+      ],
+      "summary": "Anthropic 用数千 Claude agents 扫描公开生命科学数据，生成数万候选并由人类科学家筛成数百条带证据、意义和后续实验建议的 conjecture 目录。",
+      "formulation": "生命科学发现与资助项目；conjecture 被明确界定为有强证据但尚未经实验确认的陈述。",
+      "known": "公开条目强调证据链、候选筛选、人类 refinement 和后续实验；部分候选有初步实验支持，但并非普遍确认。",
+      "gap": "这是生物数据发现，不是数学 theorem proving benchmark；公开说明不能替代对每条候选的数据/统计复核。",
+      "method": "协调 agent、专业短工 agent、公共数据分析、人工筛选与外部实验验证。",
+      "relevance": "对数学可迁移的是“高召回发现—结构化证据—独立验证—公开负结果”的流水线，而不是生命科学结论本身。",
+      "next_step": "若迁移到数学，先把候选问题的量词、来源和反例测试结构化，再让独立 reviewer 对少量高价值候选做定理级核查。",
+      "company": "Anthropic",
+      "issues": [
+        "20261211-20261218"
+      ],
+      "history": [
+        {
+          "date": "2026-12-18",
+          "note": "本期按官方发布建档；明确区分候选发现、人工筛选与实验确认。"
         }
       ]
     }
