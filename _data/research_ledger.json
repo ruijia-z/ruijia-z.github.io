@@ -2,11 +2,11 @@
   "schema_version": 1,
   "title": "研究问题与进展",
   "last_scan": {
-    "checked_on": "2026-12-18",
-    "period_start": "2026-12-11",
-    "period_end": "2026-12-18",
-    "search_start": "2026-12-10",
-    "note": "本期从 12-10 重叠扫描；新增 9 条（数学结果/问题 6 条、AI/科研工作流 3 条），更新 4 条既有记录，实质状态变化 0 条。一般 Christoffel–Minkowski 出现两篇完整判据预印本，因属重大新证明声明且未独立复证，按 watch 记录而不直接标为已解决。数学核到对象、维数、解类、定理条件和关键阈值；AI 区分官方声明、公开 Lean/Comparator 目录、产品评测与独立数学接受。",
+    "checked_on": "2026-12-25",
+    "period_start": "2026-12-18",
+    "period_end": "2026-12-25",
+    "search_start": "2026-12-17",
+    "note": "本期新增 7 条（数学 4 条、AI 3 条），复查并更新 6 条既有条目，既有状态标签变化 0 条。补录 12-12 的 ERH 子集独立 Lean 核验（非本周发布、非本站复跑）。按 arXiv 公开版本、出版社/机构页面及官方 GitHub 作选择性核查；没有穷尽全文、期刊新刊或未索引修订。",
     "pending_rechecks": [
       {
         "source_id": "chan25",
@@ -41,7 +41,12 @@
       {
         "source_id": "openai-math-20261214",
         "since": "2026-12-18",
-        "reason": "需对 ERH 与 Beal 各抽样固定提交构建，运行 Comparator，审计 axiom/依赖闭包并对齐解析主命题；当前只确认公开官方声明和目录。"
+        "reason": "2026-12-25：ERH、Hecke/Artin 已有独立固定提交验证报告；未自行复跑或全面审计解析命题对应，Beal 不在该报告覆盖范围。"
+      },
+      {
+        "source_id": "moller26-calabi-hypersurfaces",
+        "since": "2026-12-25",
+        "reason": "复核完备性构造，取得作者 Lean 工件并对齐顶层定理与公理闭包。"
       }
     ]
   },
@@ -1322,6 +1327,87 @@
       "version": "official announcement; catalog checked 2026-12-18",
       "type": "official",
       "read_depth": "2026-12-18：核对官方说明中的数千 agent、公开基因组/蛋白数据、数万候选、人工筛选后的数百条目录、证据/意义/后续实验字段与尚待实验确认的边界。项目面向生命科学，不能外推为数学定理发现评测。"
+    },
+    "wangzhu26-ancient-gauss-curvature": {
+      "title": "Compact convex ancient solutions to the Gauss curvature flow",
+      "authors": "Xu-Jia Wang; Ruixuan Zhu",
+      "url": "https://arxiv.org/abs/2612.41264v1",
+      "date": "2026-12-24",
+      "version": "arXiv:2612.41264v1; 2026-12-24 UTC（北京时间 12-25）",
+      "type": "paper",
+      "read_depth": "2026-12-25：核对 Theorem 1.1、Proposition 3.3 的解类别、扫掠域和光滑限制，以及证明纲要；未全篇复证。"
+    },
+    "zhangzhangzhu26-projected-capacity-wulff": {
+      "title": "Wulff Variations and Facet Weights for Mean Projected p-Capacity as p↓1",
+      "authors": "Rubin Zhang; Ning Zhang; Baocheng Zhu",
+      "url": "https://arxiv.org/abs/2612.41163v1",
+      "date": "2026-12-24",
+      "version": "arXiv:2612.41163v1; 2026-12-24 UTC",
+      "type": "paper",
+      "read_depth": "2026-12-25：读 Theorem 1.1 的两侧导数判据和联合极限、证明的割线机制与逆向误差；多面体权重部分未逐行复核。"
+    },
+    "moller26-calabi-hypersurfaces": {
+      "title": "Calabi’s Conjectures for Hypersurfaces",
+      "authors": "Niels Martin Møller",
+      "url": "https://arxiv.org/abs/2612.41446v1",
+      "date": "2026-12-24",
+      "version": "arXiv:2612.41446v1; 2026-12-24 UTC",
+      "type": "paper",
+      "read_depth": "2026-12-25：核对 Theorem 1、浸入与完备的含义、§2 的对称约化及作者 AI/Lean 声明；未复证构造，作者 Lean 页面本轮未能读取，未核对声明和公理。"
+    },
+    "bessa26-oblique-degenerate-boundary": {
+      "title": "Schauder-Type Hessian Regularity at Degenerate Points for Fully Nonlinear Elliptic Equations with Oblique Boundary Conditions",
+      "authors": "Junior da Silva Bessa",
+      "url": "https://arxiv.org/abs/2612.29052v1",
+      "date": "2026-12-17",
+      "version": "arXiv:2612.29052v1; 2026-12-17 16:17 UTC（北京时间 12-18）",
+      "type": "paper",
+      "read_depth": "2026-12-25：核对定义、Theorems 1.4–1.5 与 H1–H4；重点区分已有零 Hessian 二阶展开和证明该展开存在。未全篇复证。"
+    },
+    "anthropic26-claude-56": {
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+      "authors": "Anthropic",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "date": "2026-12-21",
+      "version": "official announcement",
+      "type": "official",
+      "read_depth": "2026-12-25：核对产品、官方编码/科研工作流评测和模型行为说明；未运行独立数学基准。"
+    },
+    "openai26-gpt-ada-physics": {
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "authors": "OpenAI",
+      "url": "https://openai.com/index/gpt-ada-physics/",
+      "date": "2026-12-21",
+      "version": "official research report",
+      "type": "official",
+      "read_depth": "2026-12-25：核对官方研究案例与物理学家参与过程；未独立复核物理论证或实验。"
+    },
+    "openai-math-20261219-family386": {
+      "title": "OpenAI Math: December 19 release, family 386",
+      "authors": "OpenAI",
+      "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/history.md#december-19-2026",
+      "date": "2026-12-19",
+      "version": "history.md at 25d68c071b4859f800ddbe07a3d51f37830104d2; 日志为 12-19，合并于 12-20 UTC",
+      "type": "official",
+      "read_depth": "2026-12-25：核对固定提交的更新日志及四篇文稿的声明范围；未审阅全部文稿或复跑 Lean。"
+    },
+    "rubinstein26-independent-erh-lean-check": {
+      "title": "An independent check of the Lean proof of the extended Riemann hypothesis in openai/math",
+      "authors": "Michael Rubinstein",
+      "url": "https://github.com/mrubinst/openai-erh-lean-check/tree/d6688059aef3c856f3b6b372d318e895600049f2",
+      "date": "2026-12-12",
+      "version": "independent public logs; fixed commit d6688059aef3c856f3b6b372d318e895600049f2",
+      "type": "discussion",
+      "read_depth": "2026-12-25：读独立检查页面、工具链和目标提交说明，确认其报告对两个 Comparator challenge 通过，并报告五个声明的公理输出与独立内核检查；本站未复跑，且不将结论扩至 Beal 或整个仓库。旧材料本期补录。"
+    },
+    "deepmind26-paperlib-erdos679-quantifier": {
+      "title": "PaperLib: restore the joint quantifier in Erdős problem 679",
+      "authors": "Google DeepMind Formal Papers contributors",
+      "url": "https://github.com/google-deepmind/formal-papers/commit/de27f1f53697af8cc357ba57975430e32df0b142",
+      "date": "2026-12-24",
+      "version": "merged commit de27f1f53697af8cc357ba57975430e32df0b142",
+      "type": "official",
+      "read_depth": "2026-12-25：核对合并提交中对联合量词的修订记录；未独立构建，也不据此推导题目已解。"
     }
   },
   "entries": [
@@ -1671,8 +1757,8 @@
       "evidence": "explicit",
       "source_date": "2026-10-06",
       "added_on": "2026-10-09",
-      "updated_on": "2026-12-18",
-      "checked_on": "2026-12-18",
+      "updated_on": "2026-12-25",
+      "checked_on": "2026-12-25",
       "priority": 3,
       "source_ids": [
         "lu26",
@@ -1701,7 +1787,8 @@
         "20261120-20261127",
         "20261127-20261204",
         "20261204-20261211",
-        "20261211-20261218"
+        "20261211-20261218",
+        "20261218-20261225"
       ],
       "history": [
         {
@@ -1739,6 +1826,10 @@
         {
           "date": "2026-12-18",
           "note": "openai/math 已更新至 d8a83e9，但 12-12/14 history 均为数论 families 382–385，未记录 log-BM 修订；本站仍未重放原 Lean/Comparator，状态保持 watch。"
+        },
+        {
+          "date": "2026-12-25",
+          "note": "重查 He–Liu 原稿版本和相关关键词；现有临界 p₀ 唯一性不证明 p₀=0，未取得覆盖一般原点对称类的新复核证据。"
         }
       ]
     },
@@ -5285,12 +5376,13 @@
     },
     {
       "added_on": "2026-12-11",
-      "updated_on": "2026-12-18",
-      "checked_on": "2026-12-18",
+      "updated_on": "2026-12-25",
+      "checked_on": "2026-12-25",
       "company": "Google DeepMind",
       "issues": [
         "20261204-20261211",
-        "20261211-20261218"
+        "20261211-20261218",
+        "20261218-20261225"
       ],
       "id": "deepmind-formal-papers-paperlib",
       "title": "DeepMind Formal Papers / PaperLib：大规模 AI 生成 Lean 语料与可见公理债务",
@@ -5304,7 +5396,8 @@
       "source_date": "2026-12-05",
       "priority": 3,
       "source_ids": [
-        "deepmind-formal-papers-2026"
+        "deepmind-formal-papers-2026",
+        "deepmind26-paperlib-erdos679-quantifier"
       ],
       "summary": "DeepMind 公开 Formal Papers 与共享 PaperLib，提供跨年份论文的独立 Lean 4 包、缓存和公理审计命令；官方同时明确这些形式化由 AI 自主生成且预计存在误述。",
       "formulation": "单篇项目无 sorry 并由 Lean kernel 检查，但缺失背景理论可通过带标签的 megatheorem 私有公理进入依赖；formalization.yaml 记录 axiom union。",
@@ -5321,6 +5414,10 @@
         {
           "date": "2026-12-18",
           "note": "复核 12-10 至 12-18 主分支提交：可见变化以 Pages 定时部署和 SHA-256 跳过保护为主；未据此改变任何具体数学形式化的核验状态，待办仍为抽样本地构建与公理/版本审计。"
+        },
+        {
+          "date": "2026-12-25",
+          "note": "核到 12-24 合并的 Erdős 679 联合量词修订，证明状态不变。源码归属、量词忠实度和内核通过仍需分别核对。"
         }
       ]
     },
@@ -5373,8 +5470,8 @@
       "evidence": "theorem",
       "source_date": "2026-12-14",
       "added_on": "2026-12-18",
-      "updated_on": "2026-12-18",
-      "checked_on": "2026-12-18",
+      "updated_on": "2026-12-25",
+      "checked_on": "2026-12-25",
       "priority": 3,
       "source_ids": [
         "huxiong26-christoffel-minkowski",
@@ -5389,12 +5486,17 @@
       "next_step": "优先逐条比对两套判据的等价性与端点；重做 Hu–Xiong Theorem 1.1 的充分性关键步，并检查 mixed v2 的参考体正则性/维数假设。",
       "company": "",
       "issues": [
-        "20261211-20261218"
+        "20261211-20261218",
+        "20261218-20261225"
       ],
       "history": [
         {
           "date": "2026-12-18",
           "note": "由两篇 12-14 新预印本建档；标记 watch，表示重大完整证明声明待独立审查，而非已正式接受。"
+        },
+        {
+          "date": "2026-12-25",
+          "note": "两篇仍为 v1/v2。复算 Hu–Xiong §5 Step 4：若已构造 λ_j H_j→1，则 (C3) 直接迫使 λ_j→1；未独立复证 Step 3 的分解构造或与平行体判据的互译，维持 watch。"
         }
       ]
     },
@@ -5520,8 +5622,8 @@
       "evidence": "theorem",
       "source_date": "2026-12-17",
       "added_on": "2026-12-18",
-      "updated_on": "2026-12-18",
-      "checked_on": "2026-12-18",
+      "updated_on": "2026-12-25",
+      "checked_on": "2026-12-25",
       "priority": 2,
       "source_ids": [
         "chenhewang26-two-phase-bernoulli"
@@ -5535,12 +5637,17 @@
       "next_step": "提取结构假设和缩放不变量；检验零相正密度点是否存在可量化的分层结论。",
       "company": "",
       "issues": [
-        "20261211-20261218"
+        "20261211-20261218",
+        "20261218-20261225"
       ],
       "history": [
         {
           "date": "2026-12-18",
           "note": "本期建档；已核摘要结论，结构条件待正文级审查。"
+        },
+        {
+          "date": "2026-12-25",
+          "note": "版本仍为 v1；重新核对平坦两相部分的局部正则性范围，不升级为所有自由边界点的全局光滑性。"
         }
       ]
     },
@@ -5557,8 +5664,8 @@
       "evidence": "theorem",
       "source_date": "2026-12-15",
       "added_on": "2026-12-18",
-      "updated_on": "2026-12-18",
-      "checked_on": "2026-12-18",
+      "updated_on": "2026-12-25",
+      "checked_on": "2026-12-25",
       "priority": 2,
       "source_ids": [
         "caniatogaudetsarnataroschulzetalipov26-minimal"
@@ -5572,12 +5679,17 @@
       "next_step": "核对 generic 所在拓扑与 index-one 输入，并追踪局部 Plateau 结果在环境维数 9–11 的精确边界。",
       "company": "",
       "issues": [
-        "20261211-20261218"
+        "20261211-20261218",
+        "20261218-20261225"
       ],
       "history": [
         {
           "date": "2026-12-18",
           "note": "本期建档；保持 generic、正 Ricci、维数与 index-one 限制。"
+        },
+        {
+          "date": "2026-12-25",
+          "note": "版本仍为 v1；Møller 的完备有界浸入在欧氏开集内，不是闭正 Ricci 环境中的 generic min–max 嵌入结论的反例。"
         }
       ]
     },
@@ -5593,27 +5705,33 @@
       "evidence": "official",
       "source_date": "2026-12-14",
       "added_on": "2026-12-18",
-      "updated_on": "2026-12-18",
-      "checked_on": "2026-12-18",
+      "updated_on": "2026-12-25",
+      "checked_on": "2026-12-25",
       "priority": 3,
       "source_ids": [
-        "openai-math-20261214"
+        "openai-math-20261214",
+        "rubinstein26-independent-erh-lean-check"
       ],
       "summary": "OpenAI 在 12-12/14 新增 16 篇文稿，声明覆盖 Schanuel、abc、扩展 Riemann 假设、Beal 等极强结果，并为若干顶层命题列出 Lean/Comparator 条目。",
       "formulation": "固定提交 d8a83e9 的 history、README 与 formalization.yaml；仓库总计 752 篇文稿、380 个 families，官方称约 42% 顶层结果已有形式化。",
       "known": "公开目录包含 Beal、Fermat、ERH、有效 Vojta/Zilber–Pink、p-adic Schanuel、奇 zeta 值等声明对应的 Lean declaration/configuration 名称。",
-      "gap": "本站未本地构建这些条目，未核对声明是否与每篇解析主定理完全一致，也未审计 axioms/megadtheorem/Comparator 依赖；仓库 README 明示这些是 raw research data，未形式化结果可能有问题。",
+      "gap": "ERH 子集已有公开独立工件核验报告；本站未复跑。Beal 与其余声明不在该报告范围，仍须逐项对齐数学语义、公理和解析文稿。",
       "method": "AI 生成研究文稿，部分结果配 Lean formalization 与 Comparator 声明比对。",
       "relevance": "其价值主要在验证工作流与审稿负担，而不是本站方向的直接数学结论；若属实，影响数学研究的证据标准和资源配置。",
       "next_step": "从 ERH 与 Beal 各抽取一个顶层 declaration，固定工具链构建，运行 Comparator，并列出完整公理闭包和解析命题差异。",
       "company": "OpenAI",
       "issues": [
-        "20261211-20261218"
+        "20261211-20261218",
+        "20261218-20261225"
       ],
       "history": [
         {
           "date": "2026-12-18",
           "note": "按固定提交建档；仅记录官方声明与公开 artifact，不标为数学界已确认解决。"
+        },
+        {
+          "date": "2026-12-25",
+          "note": "补记 12-12 独立核验：Michael Rubinstein 公布固定提交的 ERH/HeckeArtin Comparator 通过、内核重放和公理输出。覆盖的是具体 Lean 声明，不覆盖 Beal 或全部 16 篇；本站未复跑，整组保持 watch。"
         }
       ]
     },
@@ -5686,6 +5804,263 @@
         {
           "date": "2026-12-18",
           "note": "本期按官方发布建档；明确区分候选发现、人工筛选与实验确认。"
+        }
+      ]
+    },
+    {
+      "id": "compact-ancient-gauss-curvature-classification",
+      "title": "高斯曲率流：紧致凸古解的扫掠域分类",
+      "title_en": "Compact ancient solutions to Gauss curvature flow",
+      "kind": "result",
+      "status": "preprint",
+      "topics": [
+        "flows",
+        "hessian"
+      ],
+      "evidence": "theorem",
+      "source_date": "2026-12-24",
+      "added_on": "2026-12-25",
+      "updated_on": "2026-12-25",
+      "checked_on": "2026-12-25",
+      "priority": 3,
+      "source_ids": [
+        "wangzhu26-ancient-gauss-curvature"
+      ],
+      "summary": "扫遍全空间的紧致凸黏性古解是收缩球；非全空间的扫掠域为有界凸域乘欧氏空间。",
+      "formulation": "欧氏空间中超曲面维数至少为 2，速度为未取幂的高斯曲率 K，古解于 t=0 灭于一点。",
+      "known": "原文 Theorem 1.1 给出柱状扫掠域的存在与唯一性；光滑时非全空间分支的无界因子只有一维。",
+      "gap": "黏性类别可有平坦部分；结论不涵盖一般中间曲率速度，也不等于给出其归一化全局收敛。",
+      "method": "长短轴分解、截面体积增长、熵和反射，区分向后形状有界与轴长分离。",
+      "relevance": "可借鉴用截面控制长短轴分离以处理曲率流宽度退化；高斯映射给出的体积损失恒等式不能直接搬到中间阶。",
+      "next_step": "核对截面体积估计具体使用高斯映射雅可比的位置，区分可保留的凸几何步骤与 K 特有步骤。",
+      "company": "",
+      "issues": [
+        "20261218-20261225"
+      ],
+      "history": [
+        {
+          "date": "2026-12-25",
+          "note": "按 preprint 建档；核对 Theorem 1.1、Proposition 3.3 的解类别、扫掠域和光滑限制，以及证明纲要；未全篇复证。"
+        }
+      ]
+    },
+    {
+      "id": "projected-capacity-wulff-endpoint",
+      "title": "投影 p-容量趋于 Steiner 系数：Wulff 变分何时收敛",
+      "title_en": "Wulff variations at the projected capacity endpoint",
+      "kind": "result",
+      "status": "preprint",
+      "topics": [
+        "convex",
+        "variational",
+        "flows"
+      ],
+      "evidence": "theorem",
+      "source_date": "2026-12-24",
+      "added_on": "2026-12-25",
+      "updated_on": "2026-12-25",
+      "checked_on": "2026-12-25",
+      "priority": 3,
+      "source_ids": [
+        "zhangzhangzhu26-projected-capacity-wulff"
+      ],
+      "summary": "联合极限成立的判据是极限 Steiner 泛函有两侧 Wulff 导数；单侧导数可以不同。",
+      "formulation": "对 (k+2) 维正交投影平均外部 p-容量，考察 p 降至 1 时 Wulff 差商，允许体、扰动、指数和步长独立变化。",
+      "known": "Theorem 1.1 与 §3 将联合收敛连到两侧导数；多面体上可用法锥上线性条件检验。",
+      "gap": "并非任意连续支撑函数扰动均可不可交换地取极限；这不是曲率流熵的单调性定理。",
+      "method": "Grassmann 平均、Wulff 割线估计、面积测度及法锥上的质量分配。",
+      "relevance": "可检验投影平均泛函在接近多面体时能否合法线性化，避免把两个半方向的变化率当成同一个。",
+      "next_step": "先计算立方体的常数扰动；比较外平行体与内 Wulff 体的两侧导数。",
+      "company": "",
+      "issues": [
+        "20261218-20261225"
+      ],
+      "history": [
+        {
+          "date": "2026-12-25",
+          "note": "按 preprint 建档；读 Theorem 1.1 的两侧导数判据和联合极限、证明的割线机制与逆向误差；多面体权重部分未逐行复核。"
+        }
+      ]
+    },
+    {
+      "id": "calabi-complete-bounded-minimal-hypersurfaces",
+      "title": "Calabi 猜想：高维完备有界极小浸入的反例声明",
+      "title_en": "Calabi’s conjectures for hypersurfaces",
+      "kind": "result",
+      "status": "watch",
+      "topics": [
+        "minimal",
+        "variational",
+        "ai"
+      ],
+      "evidence": "theorem",
+      "source_date": "2026-12-24",
+      "added_on": "2026-12-25",
+      "updated_on": "2026-12-25",
+      "checked_on": "2026-12-25",
+      "priority": 3,
+      "source_ids": [
+        "moller26-calabi-hypersurfaces"
+      ],
+      "summary": "作者在每个 n≥3 声称构造欧氏单位球中的完备光滑极小超曲面浸入。",
+      "formulation": "定义域为圆盘与 S^{n-2} 的乘积，完备性相对于诱导度量；允许浸入，不要求嵌入、适当性或稳定性。",
+      "known": "Theorem 1 给出主声明，§2 将 O(n−1) 对称的极小性降为二维非局部 d-bar 系统；作者披露 AI 参与及 Lean 文件。",
+      "gap": "尚未独立检查构造的完备性，也未取得 Lean 工件作声明和公理核验；不能外推到嵌入或稳定问题。",
+      "method": "对称约化、广义 Weierstrass 表示与剖面浸入。",
+      "relevance": "将曲面构造与高维极小超曲面方程联系起来，同时说明局部曲率控制和全局完备性是不同环节。",
+      "next_step": "先核完备性所需的跨环带长度发散，再锁定工具链检查 Lean 顶层声明是否包含完备、浸入和有界三项。",
+      "company": "",
+      "issues": [
+        "20261218-20261225"
+      ],
+      "history": [
+        {
+          "date": "2026-12-25",
+          "note": "按 watch 建档；核对 Theorem 1、浸入与完备的含义、§2 的对称约化及作者 AI/Lean 声明；未复证构造，作者 Lean 页面本轮未能读取，未核对声明和公理。"
+        }
+      ]
+    },
+    {
+      "id": "oblique-boundary-zero-hessian-schauder",
+      "title": "斜导数边界：零 Hessian 点的 Schauder 展开",
+      "title_en": "Oblique boundary Schauder expansion at zero Hessian points",
+      "kind": "result",
+      "status": "preprint",
+      "topics": [
+        "hessian"
+      ],
+      "evidence": "theorem",
+      "source_date": "2026-12-17",
+      "added_on": "2026-12-25",
+      "updated_on": "2026-12-25",
+      "checked_on": "2026-12-25",
+      "priority": 2,
+      "source_ids": [
+        "bessa26-oblique-degenerate-boundary"
+      ],
+      "summary": "在已具零 Hessian 二阶展开的边界点，得到更高阶的点态误差控制。",
+      "formulation": "半球黏性问题，统一斜向性与作者 H1–H4；H4 要求冻结的齐次斜边值模型已有二阶估计。",
+      "known": "Theorem 1.4 给出 2+σ 阶余项，其中 σ 小于冻结模型指数且不超过数据指数。",
+      "gap": "不是从零开始证明所有点有二阶展开；不是全局 C²，也不解决三、四维非凹凸自主内部问题。",
+      "method": "冻结模型、几何切向逼近与仿射迭代。",
+      "relevance": "对 Hessian 边界估计有用的区分是：点态零二阶项与统一边界控制不可互换。",
+      "next_step": "在具体算子和边界条件上先检查 H4 是否可独立建立，再考虑套用。",
+      "company": "",
+      "issues": [
+        "20261218-20261225"
+      ],
+      "history": [
+        {
+          "date": "2026-12-25",
+          "note": "按 preprint 建档；核对定义、Theorems 1.4–1.5 与 H1–H4；重点区分已有零 Hessian 二阶展开和证明该展开存在。未全篇复证。"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-claude-56-research-workflow",
+      "title": "Claude Opus 5.6 / Sonnet 5.6：编码与资料核验",
+      "title_en": "Claude Opus 5.6 and Sonnet 5.6 for research workflows",
+      "kind": "ai",
+      "status": "released",
+      "topics": [
+        "ai"
+      ],
+      "evidence": "official",
+      "source_date": "2026-12-21",
+      "added_on": "2026-12-25",
+      "updated_on": "2026-12-25",
+      "checked_on": "2026-12-25",
+      "priority": 2,
+      "source_ids": [
+        "anthropic26-claude-56"
+      ],
+      "summary": "官方发布两个模型，报告代码、文档分析和科研任务工作流评测更新。",
+      "formulation": "通用模型发布及厂商评测，不是几何分析定理级评测。",
+      "known": "官方重点强调 Opus 的文档阅读和工作复查，以及 Sonnet 的高通量任务表现。",
+      "gap": "官方指标不保证引文忠实、量词无误或数学证明正确；本站未独立对测。",
+      "method": "候选生成、资料分析和编码辅助。",
+      "relevance": "适合用相同任务分别测文献提取、Lean 编译和反例查错，不以综合分替代这些指标。",
+      "next_step": "固定输入、预算和 verifier 规则，单独记录每种可复现错误。",
+      "company": "Anthropic",
+      "issues": [
+        "20261218-20261225"
+      ],
+      "history": [
+        {
+          "date": "2026-12-25",
+          "note": "按 released 建档；核对产品、官方编码/科研工作流评测和模型行为说明；未运行独立数学基准。"
+        }
+      ]
+    },
+    {
+      "id": "openai-gpt-ada-physics-collaboration",
+      "title": "GPT-Ada：人机协作的理论物理案例",
+      "title_en": "GPT-Ada and physicists’ research collaboration",
+      "kind": "ai",
+      "status": "released",
+      "topics": [
+        "ai"
+      ],
+      "evidence": "official",
+      "source_date": "2026-12-21",
+      "added_on": "2026-12-25",
+      "updated_on": "2026-12-25",
+      "checked_on": "2026-12-25",
+      "priority": 2,
+      "source_ids": [
+        "openai26-gpt-ada-physics"
+      ],
+      "summary": "OpenAI 报告研究人员借助 GPT-Ada 推进理论物理问题，并展示从理论构造到可检验原型的分工。",
+      "formulation": "官方研究案例，不是产品普遍数学正确性或独立复现声明。",
+      "known": "公告区分提出原理性构造和研究者后续实现；其中一例为时间连续的空间格点构造。",
+      "gap": "本站没有独立核对所引物理论证，不能把案例外推为数学定理自动求解率。",
+      "method": "模型提出与细化构造、人类专家检查物理假设与实现。",
+      "relevance": "对应数学工作流中先验证可操作的模型或引理，再核查其能否覆盖原命题。",
+      "next_step": "若用于数学案例评估，记录人类输入、固定产物和独立复核结果。",
+      "company": "OpenAI",
+      "issues": [
+        "20261218-20261225"
+      ],
+      "history": [
+        {
+          "date": "2026-12-25",
+          "note": "按 released 建档；核对官方研究案例与物理学家参与过程；未独立复核物理论证或实验。"
+        }
+      ]
+    },
+    {
+      "id": "openai-math-family-386-bsd-claims",
+      "title": "OpenAI family 386：BSD 秩等数论声明",
+      "title_en": "OpenAI Math family 386: BSD rank and related claims",
+      "kind": "ai",
+      "status": "watch",
+      "topics": [
+        "ai"
+      ],
+      "evidence": "official",
+      "source_date": "2026-12-19",
+      "added_on": "2026-12-25",
+      "updated_on": "2026-12-25",
+      "checked_on": "2026-12-25",
+      "priority": 2,
+      "source_ids": [
+        "openai-math-20261219-family386"
+      ],
+      "summary": "官方列出四篇文稿；有理数域上的秩声明并非一般情形的 BSD 首项系数公式。",
+      "formulation": "区分有理数域椭圆曲线的秩、数域上的有限性声明、以及整体函数域上的公式声明。",
+      "known": "固定提交的更新日志可对照四篇文稿和作者写明的范围。",
+      "gap": "本站只核官方日志，未审论文或复跑 Lean；ERH 的独立核查不覆盖本批。",
+      "method": "先做声明、解析稿、形式化工件的一一映射。",
+      "relevance": "作为科研证据分层案例，避免同一标题把秩等式和首项系数混成一个已核验命题。",
+      "next_step": "分别对齐命题域、结论与固定工件，再标记可重放范围。",
+      "company": "OpenAI",
+      "issues": [
+        "20261218-20261225"
+      ],
+      "history": [
+        {
+          "date": "2026-12-25",
+          "note": "按 watch 建档；核对固定提交的更新日志及四篇文稿的声明范围；未审阅全部文稿或复跑 Lean。"
         }
       ]
     }
